@@ -1,0 +1,9 @@
+/Hardware/**
+!/Hardware/IRArray
+!/Hardware/IRArray/*.kicad_pcb
+!/Hardware/IRArray/*.kicad_sch
+!/Hardware/IRArray/*.kicad_pro
+!/Hardware/PositionSensitiveArmor
+!/Hardware/PositionSensitiveArmor/*.kicad_pcb
+!/Hardware/PositionSensitiveArmor/*.kicad_sch
+!/Hardware/PositionSensitiveArmor/*.kicad_pro
