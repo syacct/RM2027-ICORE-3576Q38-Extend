@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Hirose_DF40C-100DP-0.4V_2x50-1MP_P0.4mm.kicad_mod",
+    "url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Connector_Hirose_DF40.pretty/Hirose_DF40C-100DP-0.4V_2x50-1MP_P0.4mm.kicad_mod",
+    "download_date": "2026-11-12",
+    "sha256": "266f1b9fbb6f643e870f354690d9feafe3913e6f04bfacf79f2fa82d51af4248"
+  },
+  {
+    "name": "Hirose_DF40C-100DS-0.4V_2x50_P0.4mm.kicad_mod",
+    "url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Connector_Hirose_DF40.pretty/Hirose_DF40C-100DS-0.4V_2x50_P0.4mm.kicad_mod",
+    "download_date": "2026-11-12",
+    "sha256": "7a182986de9a80fb623bcfad25724765bdd4e732735d42924a7eee06a1fe36a4"
+  },
+  {
+    "name": "Hirose_DF40HC(3.0)-100DS-0.4V_2x50_P0.4mm.kicad_mod",
+    "url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/Connector_Hirose_DF40.pretty/Hirose_DF40HC%283.0%29-100DS-0.4V_2x50_P0.4mm.kicad_mod",
+    "download_date": "2026-11-12",
+    "sha256": "ffcd5614277616ddc76833d0924b33c632d99397d81621f60608d2084bcadcc5"
+  }
+]

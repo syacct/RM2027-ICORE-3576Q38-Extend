@@ -1,0 +1,9 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "CarrierIO")(type "KiCad")(uri "${KIPRJMOD}/CarrierIO.kicad_sym")(options "")(descr ""))
+  (lib (name "CoreQ38")(type "KiCad")(uri "${KIPRJMOD}/CoreQ38.kicad_sym")(options "")(descr ""))
+  (lib (name "ICM-42688-P")(type "KiCad")(uri "${KIPRJMOD}/Libraries/ICM-42688-P.kicad_sym")(options "")(descr ""))
+  (lib (name "SN74AXC2T45")(type "KiCad")(uri "${KIPRJMOD}/Libraries/SN74AXC2T45.kicad_sym")(options "")(descr ""))
+  (lib (name "SN74AXC4T245")(type "KiCad")(uri "${KIPRJMOD}/Libraries/SN74AXC4T245.kicad_sym")(options "")(descr ""))
+  (lib (name "dcdc")(type "KiCad")(uri "${KIPRJMOD}/Libraries/dcdc.kicad_sym")(options "")(descr ""))
+)

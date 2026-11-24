@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Hirose_DF40C-100DP-0.4V_2x50-1MP_P0.4mm",
+    "sha256": "266f1b9fbb6f643e870f354690d9feafe3913e6f04bfacf79f2fa82d51af4248",
+    "signal_pads": 100,
+    "MP_pads": 4,
+    "pitch_mm": 0.4,
+    "row_y_mm": [
+      -1.355,
+      1.355
+    ],
+    "signal_span_mm": 19.6,
+    "pad_sizes_mm": [
+      [
+        0.23,
+        0.66
+      ]
+    ],
+    "pin1_mm": [
+      -9.8,
+      -1.355
+    ],
+    "model_references": [
+      "${KICAD10_3DMODEL_DIR}/Connector_Hirose_DF40.3dshapes/Hirose_DF40C-100DP-0.4V_2x50-1MP_P0.4mm.step"
+    ],
+    "parse": "PASS",
+    "identification": "Candidate only, Firefly exact BOM not confirmed"
+  },
+  {
+    "name": "Hirose_DF40C-100DS-0.4V_2x50_P0.4mm",
+    "sha256": "7a182986de9a80fb623bcfad25724765bdd4e732735d42924a7eee06a1fe36a4",
+    "signal_pads": 100,
+    "MP_pads": 0,
+    "pitch_mm": 0.4,
+    "row_y_mm": [
+      -1.54,
+      1.54
+    ],
+    "signal_span_mm": 19.6,
+    "pad_sizes_mm": [
+      [
+        0.2,
+        0.7
+      ]
+    ],
+    "pin1_mm": [
+      -9.8,
+      1.54
+    ],
+    "model_references": [
+      "${KICAD10_3DMODEL_DIR}/Connector_Hirose_DF40.3dshapes/Hirose_DF40C-100DS-0.4V_2x50_P0.4mm.step"
+    ],
+    "parse": "PASS",
+    "identification": "Candidate only, Firefly exact BOM not confirmed"
+  },
+  {
+    "name": "Hirose_DF40HC(3.0)-100DS-0.4V_2x50_P0.4mm",
+    "sha256": "ffcd5614277616ddc76833d0924b33c632d99397d81621f60608d2084bcadcc5",
+    "signal_pads": 100,
+    "MP_pads": 0,
+    "pitch_mm": 0.4,
+    "row_y_mm": [
+      -1.54,
+      1.54
+    ],
+    "signal_span_mm": 19.6,
+    "pad_sizes_mm": [
+      [
+        0.2,
+        0.7
+      ]
+    ],
+    "pin1_mm": [
+      -9.8,
+      1.54
+    ],
+    "model_references": [
+      "${KICAD10_3DMODEL_DIR}/Connector_Hirose_DF40.3dshapes/Hirose_DF40HC(3.0)-100DS-0.4V_2x50_P0.4mm.step"
+    ],
+    "parse": "PASS",
+    "identification": "Candidate only, Firefly exact BOM not confirmed"
+  }
+]
