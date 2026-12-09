@@ -5035,7 +5035,7 @@
 		(uuid "d9f27521-a2cd-4710-858f-ddfc402462f1")
 	)
 	(junction
-		(at 113.03 52.07)
+		(at 111.76 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db0e8c18-e962-4872-8ca9-fcfc5e11de5d")
@@ -5165,6 +5165,16 @@
 			(type default)
 		)
 		(uuid "0c265351-cde9-446b-b334-3dd89e8fbd73")
+	)
+	(wire
+		(pts
+			(xy 53.34 208.28) (xy 54.61 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c662e02-fe2a-43df-b606-b228790f0cba")
 	)
 	(wire
 		(pts
@@ -5298,7 +5308,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 154.94) (xy 95.25 154.94)
+			(xy 107.95 163.83) (xy 105.41 163.83)
 		)
 		(stroke
 			(width 0)
@@ -5528,7 +5538,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 58.42) (xy 113.03 52.07)
+			(xy 111.76 58.42) (xy 111.76 52.07)
 		)
 		(stroke
 			(width 0)
@@ -5868,7 +5878,17 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 52.07) (xy 113.03 52.07)
+			(xy 95.25 163.83) (xy 97.79 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ee33fef-d625-4b23-8019-6269e20c6e96")
+	)
+	(wire
+		(pts
+			(xy 105.41 52.07) (xy 118.11 52.07)
 		)
 		(stroke
 			(width 0)
@@ -5895,16 +5915,6 @@
 			(type default)
 		)
 		(uuid "a7440a7c-5fd1-543b-96e8-e2524ad0370b")
-	)
-	(wire
-		(pts
-			(xy 113.03 52.07) (xy 118.11 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a77d3b05-4a0b-4005-bef7-90adfa957871")
 	)
 	(wire
 		(pts
@@ -6128,7 +6138,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 77.47) (xy 118.11 77.47)
+			(xy 111.76 77.47) (xy 118.11 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6148,7 +6158,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 66.04) (xy 113.03 77.47)
+			(xy 111.76 66.04) (xy 111.76 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6537,7 +6547,7 @@
 		(uuid "ddd0c323-ca1c-4f73-8bc3-590108f6baa0")
 	)
 	(label "PORT_VBUS"
-		(at 87.63 154.94 180)
+		(at 95.25 163.83 180)
 		(effects
 			(font
 				(size 1 1)
@@ -6654,6 +6664,28 @@
 		(uuid "267642ca-288e-5c94-8844-77fe392ba8da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 140.97 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_VBUSDET"
+		(shape input)
+		(at 54.61 208.28 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "275499b4-580c-4923-b4dd-785bba0d2807")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.61 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6930,7 +6962,7 @@
 	)
 	(global_label "VCC_5V0"
 		(shape bidirectional)
-		(at 100.33 154.94 0)
+		(at 107.95 163.83 0)
 		(effects
 			(font
 				(size 1 1)
@@ -6939,7 +6971,7 @@
 		)
 		(uuid "9b67608e-f9e0-484f-9e09-23fffaaf9e57")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.33 154.94 0)
+			(at 107.95 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7006,6 +7038,28 @@
 		(uuid "add093c4-0bc5-5c2d-b6e1-db2bcc7c1fa6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 530.86 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SOM_3V3_S3"
+		(shape bidirectional)
+		(at 53.34 208.28 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "b1df1ab1-90ad-464a-bae8-59a9b9d414d9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.34 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7598,7 +7652,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uf"
+		(property "Value" "4.7uf"
 			(at 122.428 60.198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9518,7 +9572,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3K"
+		(property "Value" "8.2K"
 			(at 177.8 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9975,7 +10029,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 113.03 62.23 0)
+		(at 111.76 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9985,7 +10039,7 @@
 		(dnp no)
 		(uuid "d5f5c9c0-8b8e-462d-bcfa-90363d9234f0")
 		(property "Reference" "C32"
-			(at 110.744 57.658 0)
+			(at 109.474 57.658 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9995,8 +10049,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uf"
-			(at 110.744 60.198 0)
+		(property "Value" "4.7uf"
+			(at 109.474 60.198 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10007,7 +10061,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 113.9952 66.04 0)
+			(at 112.7252 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10018,7 +10072,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 62.23 0)
+			(at 111.76 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10029,7 +10083,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 113.03 62.23 0)
+			(at 111.76 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10405,7 +10459,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "20pf"
+		(property "Value" "33pf"
 			(at 186.436 58.674 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10700,7 +10754,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 91.44 154.94 180)
+		(at 101.6 163.83 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10711,7 +10765,7 @@
 		(fields_autoplaced yes)
 		(uuid "f8b71276-d937-483c-bcc1-dc298a7c678d")
 		(property "Reference" "D5"
-			(at 91.44 148.59 0)
+			(at 101.6 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10720,8 +10774,8 @@
 				)
 			)
 		)
-		(property "Value" "D"
-			(at 91.44 151.13 0)
+		(property "Value" "K34"
+			(at 101.6 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10731,7 +10785,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMF"
-			(at 91.44 154.94 0)
+			(at 101.6 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10742,7 +10796,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 154.94 0)
+			(at 101.6 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10753,7 +10807,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 91.44 154.94 0)
+			(at 101.6 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10764,7 +10818,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 91.44 154.94 0)
+			(at 101.6 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10775,7 +10829,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 91.44 154.94 0)
+			(at 101.6 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10903,7 +10957,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uf"
+		(property "Value" "4.7uf"
 			(at 116.078 60.198 0)
 			(show_name no)
 			(do_not_autoplace no)
