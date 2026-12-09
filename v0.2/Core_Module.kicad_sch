@@ -1,0 +1,8917 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3ca8dc95-269a-4897-ba13-21468f984ef4")
+	(paper "A2")
+	(title_block
+		(title "ICORE-3576Q38 | 核心板互连与相机保护")
+		(date "2026-11-12")
+		(rev "H")
+	)
+	(lib_symbols
+		(symbol "CoreQ38:ICORE-3576Q38_J1"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 104.14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ICORE-3576Q38_J1"
+				(at 0 100.33 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${KIPRJMOD}/../ICORE-3576Q38_ICORE-3576JQ38_ICORE-3576MQ38_Specification_CN.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Carrier connector mating with Firefly Q38 SOM J1. Pin numbers in specification V1.1, 2026-09-22."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Confirm carrier-side mating MPN and land pattern against Firefly BOM."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ICORE-3576Q38_J1_0_1"
+				(rectangle
+					(start -33.02 96.52)
+					(end 33.02 -95.25)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ICORE-3576Q38_J1_1_1"
+				(pin passive line
+					(at -36.83 93.98 0)
+					(length 3.81)
+					(name "CLK_32K_IN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CLK0_32K_OUT" passive line)
+					(alternate "GPIO0_A2_d" passive line)
+					(alternate "I2C6_SCL_M0" passive line)
+				)
+				(pin passive line
+					(at 36.83 93.98 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -36.83 90.17 0)
+					(length 3.81)
+					(name "UART0_RX_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_d5_u" passive line)
+					(alternate "JTAG_TMS_M1" passive line)
+				)
+				(pin output line
+					(at 36.83 90.17 180)
+					(length 3.81)
+					(name "GPIO4_B4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN1_RX_M2" passive line)
+					(alternate "FLEXBUS0_CSN_M4" passive line)
+					(alternate "GPIO4_B4_d" passive line)
+					(alternate "I2C3_SDA_M0" passive line)
+					(alternate "SPDIF_RX0_M0" passive line)
+					(alternate "UART2_RX_M1" passive line)
+				)
+				(pin output line
+					(at -36.83 86.36 0)
+					(length 3.81)
+					(name "UART0_TX_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_D4_u" passive line)
+					(alternate "JTAG_TCK_M1" passive line)
+				)
+				(pin output line
+					(at 36.83 86.36 180)
+					(length 3.81)
+					(name "GPIO4_B5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN1_TX_M2" passive line)
+					(alternate "FLEXBUS0_D15_M1" passive line)
+					(alternate "GPIO4_B5_d" passive line)
+					(alternate "I2C3_SCL_M0" passive line)
+					(alternate "PCIE0_CLKREQN_M2" passive line)
+					(alternate "SPDIF_TX0_M0" passive line)
+					(alternate "UART2_TX_M1" passive line)
+				)
+				(pin input line
+					(at -36.83 82.55 0)
+					(length 3.81)
+					(name "SARADC_IN0_BOOT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 36.83 82.55 180)
+					(length 3.81)
+					(name "GPIO4_A6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN0_RX_M2" passive line)
+					(alternate "FLEXBUS0_D14_M1" passive line)
+					(alternate "GPIO4_A6_d" passive line)
+					(alternate "I2C4_SDA_M1" passive line)
+					(alternate "PDM1_CLK0_M1" passive line)
+					(alternate "SAI4_LRCK_M0" passive line)
+					(alternate "SPI3_MISO_M2" passive line)
+					(alternate "UART6_RX_M0" passive line)
+				)
+				(pin input line
+					(at -36.83 78.74 0)
+					(length 3.81)
+					(name "SARADC_IN1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 36.83 78.74 180)
+					(length 3.81)
+					(name "GPIO4_A4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN0_TX_M2" passive line)
+					(alternate "FLEXBUS0_D13_M1" passive line)
+					(alternate "GPIO4_A4_d" passive line)
+					(alternate "I2C4_SCL_M1" passive line)
+					(alternate "PDM1_SDI3_M1" passive line)
+					(alternate "SAI4_SCLK_M0" passive line)
+					(alternate "SPI3_MOSI_M2" passive line)
+					(alternate "UART6_TX_M0" passive line)
+				)
+				(pin passive line
+					(at -36.83 74.93 0)
+					(length 3.81)
+					(name "SARADC_IN3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 36.83 74.93 180)
+					(length 3.81)
+					(name "GPIO4_A3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "FLEXBUS1_CSN_M4" passive line)
+					(alternate "GPIO4_A3_D" passive line)
+					(alternate "I2C2_SCL_M2" passive line)
+					(alternate "PWM2_CH4_M1" passive line)
+					(alternate "SAI1_SCLK_M0" passive line)
+					(alternate "SPI3_CSN0_M2" passive line)
+					(alternate "UART5_RTSN_M1" passive line)
+				)
+				(pin passive line
+					(at -36.83 71.12 0)
+					(length 3.81)
+					(name "SARADC_IN4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 36.83 71.12 180)
+					(length 3.81)
+					(name "GPIO4_A5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "FLEXBUS1_D12_M1" passive line)
+					(alternate "GPIO4_A5_d" passive line)
+					(alternate "I2C2_SDA_M2" passive line)
+					(alternate "PCIE1_CLKREQN_M2" passive line)
+					(alternate "SAI1_LRCK_M0" passive line)
+					(alternate "SPI4_CSN1_M2" passive line)
+					(alternate "UART5_CTSN_M1" passive line)
+				)
+				(pin passive line
+					(at -36.83 67.31 0)
+					(length 3.81)
+					(name "GPIO4_C2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN0_TX_M1" passive line)
+					(alternate "DSM_AUD_RP_M1" passive line)
+					(alternate "GPIO4_C2_d" passive line)
+					(alternate "HDMI_TX_SCL" passive line)
+					(alternate "I2C2_SCL_M3" passive line)
+					(alternate "PWM2_CH0_M1" passive line)
+					(alternate "UART9_TX_M2" passive line)
+				)
+				(pin input line
+					(at 36.83 67.31 180)
+					(length 3.81)
+					(name "USB2_OTG0_VBUSDET"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 63.5 0)
+					(length 3.81)
+					(name "GPIO4_C1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSM_AUD_LN_M1" passive line)
+					(alternate "EDP_TX_HPDIN_M0" passive line)
+					(alternate "GPIO4_C1_d" passive line)
+					(alternate "HDMI_TX_HPDIN_M0" passive line)
+					(alternate "I2C7_SDA_M3" passive line)
+					(alternate "PCIE1_CLKREQN_M3" passive line)
+					(alternate "PWM0_CH1_M1" passive line)
+					(alternate "UART11_RX_M2" passive line)
+				)
+				(pin passive line
+					(at 36.83 63.5 180)
+					(length 3.81)
+					(name "USB_ID_VERIFY"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 59.69 0)
+					(length 3.81)
+					(name "GPIO4_C0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSM_AUD_LP_M1" passive line)
+					(alternate "GPIO4_C0_d" passive line)
+					(alternate "HDMI_TX_CEC_M0" passive line)
+					(alternate "I2C7_SCL_M3" passive line)
+					(alternate "PCIE1_WAKEN_M3" passive line)
+					(alternate "PWM1_CH5_M1" passive line)
+					(alternate "SAI4_MCLK_M2" passive line)
+					(alternate "SPI4_CSN1_M0" passive line)
+					(alternate "UART11_TX_M2" passive line)
+				)
+				(pin input line
+					(at 36.83 59.69 180)
+					(length 3.81)
+					(name "GPIO0_C4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_C4_d" passive line)
+					(alternate "PDM0_CLK0_M0" passive line)
+					(alternate "PWM0_CH0_M0" passive line)
+					(alternate "SAI0_MCLK_M1" passive line)
+					(alternate "UART10_TX_M2" passive line)
+				)
+				(pin passive line
+					(at -36.83 55.88 0)
+					(length 3.81)
+					(name "GPIO4_C3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN0_RX_M1" passive line)
+					(alternate "DSM_AUD_RN_M1" passive line)
+					(alternate "GPIO4_C3_d" passive line)
+					(alternate "HDMI_TX_SDA" passive line)
+					(alternate "I2C2_SDA_M3" passive line)
+					(alternate "PWM2_CH1_M1" passive line)
+					(alternate "UART9_RX_M2" passive line)
+				)
+				(pin passive line
+					(at 36.83 55.88 180)
+					(length 3.81)
+					(name "GPIO0_C5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DP_HPDIN_M1" passive line)
+					(alternate "GPIO0_C5_d" passive line)
+					(alternate "I3C0_SDA_PU_M0" passive line)
+					(alternate "SAI0_SDO0_M1" passive line)
+					(alternate "UART10_RX_M2" passive line)
+				)
+				(pin passive line
+					(at -36.83 52.07 0)
+					(length 3.81)
+					(name "GPIO4_C7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN1_RX_M1" passive line)
+					(alternate "GPIO4_C7_d" passive line)
+					(alternate "I2C6_SDA_M3" passive line)
+					(alternate "PWM2_CH3_M1" passive line)
+					(alternate "SAI4_SCLK_M2" passive line)
+					(alternate "SPI4_CLK_M0" passive line)
+					(alternate "VP2_SYNC_OUT" passive line)
+				)
+				(pin passive line
+					(at 36.83 52.07 180)
+					(length 3.81)
+					(name "GPIO0_D3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_D3_d" passive line)
+					(alternate "GPU_AVS" passive line)
+					(alternate "I2C4_SDA_M0" passive line)
+					(alternate "PDM0_SDI3_M0" passive line)
+					(alternate "PWM2_CH0_M0" passive line)
+					(alternate "SAI0_SDI3_M1" passive line)
+					(alternate "SAI0_SDO1_M1" passive line)
+					(alternate "UART1_RTSN_M0" passive line)
+				)
+				(pin passive line
+					(at -36.83 48.26 0)
+					(length 3.81)
+					(name "GPIO4_C6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN1_TX_M1" passive line)
+					(alternate "GPIO4_C6_d" passive line)
+					(alternate "I2C6_SCL_M3" passive line)
+					(alternate "PCIE0_CLKREQN_M3" passive line)
+					(alternate "PWM2_CH2_M1" passive line)
+					(alternate "SAI4_SDI_M2" passive line)
+					(alternate "SATA0_ACTLED_M1" passive line)
+					(alternate "SPI4_MISO_M0" passive line)
+					(alternate "VP1_SYNC_OUT" passive line)
+				)
+				(pin passive line
+					(at 36.83 48.26 180)
+					(length 3.81)
+					(name "GPIO0_D2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CPUBIG_AVS" passive line)
+					(alternate "GPIO0_D2_d" passive line)
+					(alternate "I2C4_SCL_M0" passive line)
+					(alternate "PDM0_SDI2_M0" passive line)
+					(alternate "PWM1_CH5_M0" passive line)
+					(alternate "SAI0_SDI2_M1" passive line)
+					(alternate "SAI0_SDO2_M1" passive line)
+					(alternate "UART1_CTSN_M0" passive line)
+				)
+				(pin passive line
+					(at -36.83 44.45 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 36.83 44.45 180)
+					(length 3.81)
+					(name "SPI0_CSN0_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_C6_d" passive line)
+					(alternate "I2C3_SCL_M1" passive line)
+					(alternate "SAI0_SCLK_M1" passive line)
+				)
+				(pin passive line
+					(at -36.83 40.64 0)
+					(length 3.81)
+					(name "PCIE0_REFCLKN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 36.83 40.64 180)
+					(length 3.81)
+					(name "SPI0_MOSI_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_D0_d" passive line)
+					(alternate "PDM0_SDI0_M0" passive line)
+					(alternate "SAI0_SDI0_M1" passive line)
+				)
+				(pin passive line
+					(at -36.83 36.83 0)
+					(length 3.81)
+					(name "PCIE0_REFCLKP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 36.83 36.83 180)
+					(length 3.81)
+					(name "SPI0_CLK_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_C7_d" passive line)
+					(alternate "I2C3_SDA_M1" passive line)
+					(alternate "SAI0_LRCK_M1" passive line)
+				)
+				(pin passive line
+					(at -36.83 33.02 0)
+					(length 3.81)
+					(name "PCIE0_RXN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "SATA0_RXN" passive line)
+				)
+				(pin input line
+					(at 36.83 33.02 180)
+					(length 3.81)
+					(name "SPI0_MISO_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_d1_d" passive line)
+					(alternate "PDM0_SDI1_M0" passive line)
+					(alternate "SAI0_SDI1_M1" passive line)
+					(alternate "SAI0_SDO3_M1" passive line)
+				)
+				(pin passive line
+					(at -36.83 29.21 0)
+					(length 3.81)
+					(name "PCIE0_RXP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "SATA0_RXP" passive line)
+				)
+				(pin passive line
+					(at 36.83 29.21 180)
+					(length 3.81)
+					(name "GPIO0_B7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_B7_d" passive line)
+					(alternate "I2C2_SCL_M0" passive line)
+					(alternate "NPU_AVS" passive line)
+					(alternate "PWM1_CH4_M0" passive line)
+					(alternate "UART1_TX_M0" passive line)
+				)
+				(pin passive line
+					(at -36.83 25.4 0)
+					(length 3.81)
+					(name "PCIE0_TXN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "SATA0_TXN" passive line)
+				)
+				(pin passive line
+					(at 36.83 25.4 180)
+					(length 3.81)
+					(name "GPIO0_C0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CPULIT_AVS" passive line)
+					(alternate "GPIO0_C0_d" passive line)
+					(alternate "I2C2_SDA_M0" passive line)
+					(alternate "PWM1_CH3_M0" passive line)
+					(alternate "UART1_RX_M0" passive line)
+				)
+				(pin passive line
+					(at -36.83 21.59 0)
+					(length 3.81)
+					(name "PCIE0_TXP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "SATA0_TXP" passive line)
+				)
+				(pin passive line
+					(at 36.83 21.59 180)
+					(length 3.81)
+					(name "GPIO0_B4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_B4_d" passive line)
+					(alternate "I2C1_SCL_M1" passive line)
+					(alternate "PWM1_CH0_M0" passive line)
+					(alternate "REF_CLK1_OUT" passive line)
+					(alternate "UART4_TX_M2" passive line)
+				)
+				(pin passive line
+					(at -36.83 17.78 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 17.78 180)
+					(length 3.81)
+					(name "GPIO0_B5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_B5_d" passive line)
+					(alternate "I2C1_SDA_M1" passive line)
+					(alternate "PWM1_CH1_M0" passive line)
+					(alternate "REF_CLK2_OUT" passive line)
+					(alternate "UART4_RX_M2" passive line)
+				)
+				(pin passive line
+					(at -36.83 13.97 0)
+					(length 3.81)
+					(name "PCIE1_TXP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "SATA1_TXP" passive line)
+					(alternate "USB3_OTG1_SSTXP" passive line)
+				)
+				(pin passive line
+					(at 36.83 13.97 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 10.16 0)
+					(length 3.81)
+					(name "PCIE1_TXN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "SATA1_TXN" passive line)
+					(alternate "USB3_OTG1_SSTXN" passive line)
+				)
+				(pin passive line
+					(at 36.83 10.16 180)
+					(length 3.81)
+					(name "USB2_OTG1_DP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 6.35 0)
+					(length 3.81)
+					(name "PCIE1_RXP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "SATA1_RXP" passive line)
+					(alternate "USB3_OTG1_SSRXP" passive line)
+				)
+				(pin passive line
+					(at 36.83 6.35 180)
+					(length 3.81)
+					(name "USB2_OTG1_DM"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 2.54 0)
+					(length 3.81)
+					(name "PCIE1_RXN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "SATA1_RXN" passive line)
+					(alternate "USB3_OTG1_SSRXN" passive line)
+				)
+				(pin bidirectional line
+					(at 36.83 2.54 180)
+					(length 3.81)
+					(name "USB2_OTG0_DP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 -1.27 0)
+					(length 3.81)
+					(name "PCIE1_REFCLKP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 36.83 -1.27 180)
+					(length 3.81)
+					(name "USB2_OTG0_DM"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 -5.08 0)
+					(length 3.81)
+					(name "PCIE1_REFCLKN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 -5.08 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 -8.89 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 -8.89 180)
+					(length 3.81)
+					(name "DP_TX_AUXP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "56"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -36.83 -12.7 0)
+					(length 3.81)
+					(name "CSI0_D0P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "57"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_CPHY_CSI_RX_TRIO0_B" passive line)
+					(alternate "MIPI_DPHY_CSI0_RX_D0P" passive line)
+				)
+				(pin passive line
+					(at 36.83 -12.7 180)
+					(length 3.81)
+					(name "DP_TX_AUXN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "58"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -36.83 -16.51 0)
+					(length 3.81)
+					(name "CSI0_D0N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "59"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_CPHY_CSI_RX_TRIO0_A" passive line)
+					(alternate "MIPI_DPHY_CSI0_RX_D0N" passive line)
+				)
+				(pin passive line
+					(at 36.83 -16.51 180)
+					(length 3.81)
+					(name "USB3_OTG0_SSRX1P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "60"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DP_TX_D0P" passive line)
+				)
+				(pin input line
+					(at -36.83 -20.32 0)
+					(length 3.81)
+					(name "CSI0_D1P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "61"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_CPHY_CSI_RX_TRIO1_A" passive line)
+					(alternate "MIPI_DPHY_CSI0_RX_D1P" passive line)
+				)
+				(pin passive line
+					(at 36.83 -20.32 180)
+					(length 3.81)
+					(name "USB3_OTG0_SSRX1N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "62"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DP_TX_D0N" passive line)
+				)
+				(pin input line
+					(at -36.83 -24.13 0)
+					(length 3.81)
+					(name "CSI0_D1N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "63"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_CPHY_CSI_RX_TRIO0_C" passive line)
+					(alternate "MIPI_DPHY_CSI0_RX_D1N" passive line)
+				)
+				(pin passive line
+					(at 36.83 -24.13 180)
+					(length 3.81)
+					(name "USB3_OTG0_SSTX1P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "64"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DP_TX_D1P" passive line)
+				)
+				(pin input line
+					(at -36.83 -27.94 0)
+					(length 3.81)
+					(name "CSI0_CLKP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "65"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_CPHY_CSI_RX_TRIO1_C" passive line)
+					(alternate "MIPI_DPHY_CSI0_RX_CLKP" passive line)
+				)
+				(pin passive line
+					(at 36.83 -27.94 180)
+					(length 3.81)
+					(name "USB3_OTG0_SSTX1N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "66"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DP_TX_D1N" passive line)
+				)
+				(pin input line
+					(at -36.83 -31.75 0)
+					(length 3.81)
+					(name "CSI0_CLKN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "67"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_CPHY_CSI_RX_TRIO1_B" passive line)
+					(alternate "MIPI_DPHY_CSI0_RX_CLKN" passive line)
+				)
+				(pin passive line
+					(at 36.83 -31.75 180)
+					(length 3.81)
+					(name "USB3_OTG0_SSRX2P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "68"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DP_TX_D2P" passive line)
+				)
+				(pin input line
+					(at -36.83 -35.56 0)
+					(length 3.81)
+					(name "CSI0_D2P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "69"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_CPHY_CSI_RX_TRIO2_B" passive line)
+					(alternate "MIPI_DPHY_CSI0_RX_D2P" passive line)
+				)
+				(pin passive line
+					(at 36.83 -35.56 180)
+					(length 3.81)
+					(name "USB3_OTG0_SSRX2N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "70"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DP_TX_D2N" passive line)
+				)
+				(pin input line
+					(at -36.83 -39.37 0)
+					(length 3.81)
+					(name "CSI0_D2N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "71"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_CPHY_CSI_RX_TRIO2_A" passive line)
+					(alternate "MIPI_DPHY_CSI0_RX_D2N" passive line)
+				)
+				(pin passive line
+					(at 36.83 -39.37 180)
+					(length 3.81)
+					(name "USB3_OTG0_SSTX2P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "72"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DP_TX_D3P" passive line)
+				)
+				(pin input line
+					(at -36.83 -43.18 0)
+					(length 3.81)
+					(name "CSI0_D3P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "73"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI0_RX_D3P" passive line)
+				)
+				(pin passive line
+					(at 36.83 -43.18 180)
+					(length 3.81)
+					(name "USB3_OTG0_SSTX2N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "74"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DP_TX_D3N" passive line)
+				)
+				(pin input line
+					(at -36.83 -46.99 0)
+					(length 3.81)
+					(name "CSI0_D3N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "75"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_CPHY_CSI_RX_TRIO2_C" passive line)
+					(alternate "MIPI_DPHY_CSI0_RX_D3N" passive line)
+				)
+				(pin passive line
+					(at 36.83 -46.99 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "76"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 -50.8 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "77"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 36.83 -50.8 180)
+					(length 3.81)
+					(name "CSI1_D2P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "78"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI1_RX_D2P" passive line)
+					(alternate "MIPI_DPHY_CSI2_RX_D0P" passive line)
+				)
+				(pin passive line
+					(at -36.83 -54.61 0)
+					(length 3.81)
+					(name "HDMI_TX_SBDN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "79"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_AUXN" passive line)
+				)
+				(pin input line
+					(at 36.83 -54.61 180)
+					(length 3.81)
+					(name "CSI1_D2N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "80"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI1_RX_D2N" passive line)
+					(alternate "MIPI_DPHY_CSI2_RX_D0N" passive line)
+				)
+				(pin passive line
+					(at -36.83 -58.42 0)
+					(length 3.81)
+					(name "HDMI_TX_SBDP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "81"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_AUXP" passive line)
+				)
+				(pin input line
+					(at 36.83 -58.42 180)
+					(length 3.81)
+					(name "CSI1_D3P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "82"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI1_RX_D3P" passive line)
+					(alternate "MIPI_DPHY_CSI2_RX_D1P" passive line)
+				)
+				(pin passive line
+					(at -36.83 -62.23 0)
+					(length 3.81)
+					(name "HDMI_TX_D3N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "83"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_D3N" passive line)
+				)
+				(pin input line
+					(at 36.83 -62.23 180)
+					(length 3.81)
+					(name "CSI1_D3N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "84"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI1_RX_D3N" passive line)
+					(alternate "MIPI_DPHY_CSI2_RX_D1N" passive line)
+				)
+				(pin passive line
+					(at -36.83 -66.04 0)
+					(length 3.81)
+					(name "HDMI_TX_D3P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "85"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_D3P" passive line)
+				)
+				(pin passive line
+					(at 36.83 -66.04 180)
+					(length 3.81)
+					(name "CSI2_CLKP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "86"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI2_RX_CLKP" passive line)
+				)
+				(pin passive line
+					(at -36.83 -69.85 0)
+					(length 3.81)
+					(name "HDMI_TX_D0N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "87"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_D0N" passive line)
+				)
+				(pin passive line
+					(at 36.83 -69.85 180)
+					(length 3.81)
+					(name "CSI2_CLKN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "88"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI2_RX_CLKN" passive line)
+				)
+				(pin passive line
+					(at -36.83 -73.66 0)
+					(length 3.81)
+					(name "HDMI_TX_D0P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "89"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_D0P" passive line)
+				)
+				(pin input line
+					(at 36.83 -73.66 180)
+					(length 3.81)
+					(name "CSI1_CLKP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "90"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI1_RX_CLKP" passive line)
+				)
+				(pin passive line
+					(at -36.83 -77.47 0)
+					(length 3.81)
+					(name "HDMI_TX_D1N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "91"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_D1N" passive line)
+				)
+				(pin input line
+					(at 36.83 -77.47 180)
+					(length 3.81)
+					(name "CSI1_CLKN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "92"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI1_RX_CLKN" passive line)
+				)
+				(pin passive line
+					(at -36.83 -81.28 0)
+					(length 3.81)
+					(name "HDMI_TX_D1P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "93"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_D1P" passive line)
+				)
+				(pin input line
+					(at 36.83 -81.28 180)
+					(length 3.81)
+					(name "CSI1_D1P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "94"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI1_RX_D1P" passive line)
+				)
+				(pin passive line
+					(at -36.83 -85.09 0)
+					(length 3.81)
+					(name "HDMI_TX_D2N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "95"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_D2N" passive line)
+				)
+				(pin input line
+					(at 36.83 -85.09 180)
+					(length 3.81)
+					(name "CSI1_D1N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "96"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI1_RX_D1N" passive line)
+				)
+				(pin passive line
+					(at -36.83 -88.9 0)
+					(length 3.81)
+					(name "HDMI_TX_D2P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "97"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_D2P" passive line)
+				)
+				(pin input line
+					(at 36.83 -88.9 180)
+					(length 3.81)
+					(name "CSI1_D0P"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "98"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI1_RX_D0P" passive line)
+				)
+				(pin passive line
+					(at -36.83 -92.71 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "99"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 36.83 -92.71 180)
+					(length 3.81)
+					(name "CSI1_D0N"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "100"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "MIPI_DPHY_CSI1_RX_D0N" passive line)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CoreQ38:ICORE-3576Q38_J2"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 104.14 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ICORE-3576Q38_J2"
+				(at 0 100.33 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${KIPRJMOD}/../ICORE-3576Q38_ICORE-3576JQ38_ICORE-3576MQ38_Specification_CN.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Carrier connector mating with Firefly Q38 SOM J2. Pin numbers in specification V1.1, 2026-09-22."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Confirm carrier-side mating MPN and land pattern against Firefly BOM."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ICORE-3576Q38_J2_0_1"
+				(rectangle
+					(start -33.02 96.52)
+					(end 33.02 -95.25)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ICORE-3576Q38_J2_1_1"
+				(pin power_in line
+					(at -36.83 93.98 0)
+					(length 3.81)
+					(name "VCC5V0_SYS_S5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 36.83 93.98 180)
+					(length 3.81)
+					(name "VCC5V0_SYS_S5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -36.83 90.17 0)
+					(length 3.81)
+					(name "VCC5V0_SYS_S5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 36.83 90.17 180)
+					(length 3.81)
+					(name "VCC5V0_SYS_S5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -36.83 86.36 0)
+					(length 3.81)
+					(name "VCC5V0_SYS_S5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 36.83 86.36 180)
+					(length 3.81)
+					(name "VCC5V0_SYS_S5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -36.83 82.55 0)
+					(length 3.81)
+					(name "VCC5V0_SYS_S5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 36.83 82.55 180)
+					(length 3.81)
+					(name "VCC5V0_SYS_S5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -36.83 78.74 0)
+					(length 3.81)
+					(name "VCC5V0_SYS_S5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 78.74 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 74.93 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 74.93 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 71.12 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 71.12 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 67.31 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 67.31 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 63.5 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 63.5 180)
+					(length 3.81)
+					(name "VCCA_RK806S_NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "VCCA_RK806S" passive line)
+				)
+				(pin input line
+					(at -36.83 59.69 0)
+					(length 3.81)
+					(name "PWRON_L"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 36.83 59.69 180)
+					(length 3.81)
+					(name "VCC_1V8_S3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 55.88 0)
+					(length 3.81)
+					(name "VCCA_3V3_S0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 55.88 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -36.83 52.07 0)
+					(length 3.81)
+					(name "VDC_EXT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 52.07 180)
+					(length 3.81)
+					(name "GPIO2_B5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_RXCLK_M1" passive line)
+					(alternate "GPIO2_B5_d" passive line)
+					(alternate "PDM0_CLK0_M3" passive line)
+					(alternate "SAI0_MCLK_M0" passive line)
+					(alternate "SATA1_ACTLED_M0" passive line)
+					(alternate "SDMMC1_DETN_M1" passive line)
+					(alternate "SPI4_MISO_M3" passive line)
+					(alternate "UART7_RTSN_M0" passive line)
+					(alternate "VI_CIF_D8" passive line)
+				)
+				(pin power_out line
+					(at -36.83 48.26 0)
+					(length 3.81)
+					(name "VCC_3V3_S3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 48.26 180)
+					(length 3.81)
+					(name "GPIO2_B3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_TXCLK_M1" passive line)
+					(alternate "GPIO2_B3_d" passive line)
+					(alternate "PCIE1_CLKREQN_M0" passive line)
+					(alternate "PDM0_CLK1_M3" passive line)
+					(alternate "SAI0_SDO2_M0" passive line)
+					(alternate "SDMMC1_CLK_M1" passive line)
+					(alternate "SPI4_CLK_M3" passive line)
+					(alternate "UART1_RTSN_M1" passive line)
+					(alternate "VI_CIF_D10" passive line)
+				)
+				(pin passive line
+					(at -36.83 44.45 0)
+					(length 3.81)
+					(name "VCC_3V3_S3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 44.45 180)
+					(length 3.81)
+					(name "GPIO2_B2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_TXD3_M1" passive line)
+					(alternate "GPIO2_B2_d" passive line)
+					(alternate "PCIE0_CLKREQN_M0" passive line)
+					(alternate "PDM0_SDI1_M3" passive line)
+					(alternate "SAI0_SDI2_M0" passive line)
+					(alternate "SDMMC1_CMD_M1" passive line)
+					(alternate "SPI4_CSN0_M3" passive line)
+					(alternate "UART1_CTSN_M1" passive line)
+					(alternate "VI_CIF_D11" passive line)
+				)
+				(pin input line
+					(at -36.83 40.64 0)
+					(length 3.81)
+					(name "NPOR_L"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "NPOR" passive line)
+				)
+				(pin passive line
+					(at 36.83 40.64 180)
+					(length 3.81)
+					(name "GPIO2_B4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_TXD2_M1" passive line)
+					(alternate "GPIO2_B4_d" passive line)
+					(alternate "PDM0_SDI0_M3" passive line)
+					(alternate "SAI0_SDI3_M0" passive line)
+					(alternate "SATA0_ACTLED_M0" passive line)
+					(alternate "SDMMC1_PWREN_M1" passive line)
+					(alternate "SPI4_MOSI_M3" passive line)
+					(alternate "UART7_CTSN_M0" passive line)
+					(alternate "VI_CIF_D9" passive line)
+				)
+				(pin passive line
+					(at -36.83 36.83 0)
+					(length 3.81)
+					(name "PMIC_EXT_EN_OUT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 36.83 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 33.02 0)
+					(length 3.81)
+					(name "GPIO0_A0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "AUPLL_CLK_IN_M0" passive line)
+					(alternate "GPIO0_A0_d" passive line)
+					(alternate "REF_CLK0_OUT" passive line)
+				)
+				(pin passive line
+					(at 36.83 33.02 180)
+					(length 3.81)
+					(name "GPIO1_B4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_RXD2_M1" passive line)
+					(alternate "GPIO1_B4_d" passive line)
+					(alternate "I2C9_SDA_M1" passive line)
+					(alternate "PCIE1_CLKREQN_M1" passive line)
+					(alternate "PWM1_CH0_M1" passive line)
+					(alternate "SAI3_SCLK_M1" passive line)
+					(alternate "SDMMC1_D0_M0" passive line)
+					(alternate "SPI1_CLK_M0" passive line)
+				)
+				(pin passive line
+					(at -36.83 29.21 0)
+					(length 3.81)
+					(name "GPIO3_A2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN1_TX_M3" passive line)
+					(alternate "ETH0_RXCTL_M1" passive line)
+					(alternate "ETH1_PPSCLK_M0" passive line)
+					(alternate "GPIO3_A2_d" passive line)
+					(alternate "MIPI_TE_M1" passive line)
+					(alternate "SAI3_SDO_M2" passive line)
+					(alternate "SPDIF_RX1_M1" passive line)
+					(alternate "SPI3_MISO_M0" passive line)
+					(alternate "UART3_CTSN_M0" passive line)
+					(alternate "VI_CIF_CLKO" passive line)
+				)
+				(pin passive line
+					(at 36.83 29.21 180)
+					(length 3.81)
+					(name "GPIO1_C1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_TXCLK_M1" passive line)
+					(alternate "GPIO1_C1_d" passive line)
+					(alternate "PDM0_CLK0_M2" passive line)
+					(alternate "SAI3_MCLK_M1" passive line)
+					(alternate "SDMMC1_CLK_M0" passive line)
+					(alternate "UART3_RX_M2" passive line)
+				)
+				(pin passive line
+					(at -36.83 25.4 0)
+					(length 3.81)
+					(name "GPIO3_A3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN1_RX_M3" passive line)
+					(alternate "ETH0_RXD1_M1" passive line)
+					(alternate "ETH1_PTP_REFCLK_M0" passive line)
+					(alternate "GPIO3_A3_d" passive line)
+					(alternate "SAI3_SDI_M2" passive line)
+					(alternate "SPDIF_TX1_M1" passive line)
+					(alternate "SPI3_CSN0_M0" passive line)
+					(alternate "UART3_RTSN_M0" passive line)
+					(alternate "VI_CIF_CLKI" passive line)
+				)
+				(pin passive line
+					(at 36.83 25.4 180)
+					(length 3.81)
+					(name "GPIO1_B7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_TXD2_M1" passive line)
+					(alternate "GPIO1_B7_d" passive line)
+					(alternate "PCIE0_WAKEN_M1" passive line)
+					(alternate "SAI3_SDI_M1" passive line)
+					(alternate "SDMMC1_D3_M0" passive line)
+					(alternate "SPI1_CSN0_M0" passive line)
+					(alternate "UART3_RTSN_M2" passive line)
+				)
+				(pin passive line
+					(at -36.83 21.59 0)
+					(length 3.81)
+					(name "GPIO3_A1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_MDC_M1" passive line)
+					(alternate "ETH1_PPSTRIG_M0" passive line)
+					(alternate "GPIO3_A1_d" passive line)
+					(alternate "I2C7_SDA_M1" passive line)
+					(alternate "SAI3_LRCK_M2" passive line)
+					(alternate "SPI3_MOSI_M0" passive line)
+					(alternate "UART3_RX_M0" passive line)
+					(alternate "VI_CIF_VSYNC" passive line)
+				)
+				(pin passive line
+					(at 36.83 21.59 180)
+					(length 3.81)
+					(name "GPIO1_B5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_RXD3_M1" passive line)
+					(alternate "GPIO1_B5_d" passive line)
+					(alternate "I2C9_SCL_M1" passive line)
+					(alternate "PCIE1_WAKEN_M1" passive line)
+					(alternate "PWM1_CH1_M1" passive line)
+					(alternate "SAI3_LRCK_M1" passive line)
+					(alternate "SDMMC1_D1_M0" passive line)
+					(alternate "SPI1_MOSI_M0" passive line)
+				)
+				(pin passive line
+					(at -36.83 17.78 0)
+					(length 3.81)
+					(name "GPIO3_A0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_MDIO_M1" passive line)
+					(alternate "GPIO3_A0_d" passive line)
+					(alternate "I2C7_SCL_M1" passive line)
+					(alternate "SAI3_SCLK_M2" passive line)
+					(alternate "SPI3_CLK_M0" passive line)
+					(alternate "UART3_TX_M0" passive line)
+					(alternate "VI_CIF_HREF" passive line)
+				)
+				(pin passive line
+					(at 36.83 17.78 180)
+					(length 3.81)
+					(name "GPIO1_B6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_RXCLK_M1" passive line)
+					(alternate "GPIO1_B6_d" passive line)
+					(alternate "PCIE0_CLKREQN_M1" passive line)
+					(alternate "SAI3_SDO_M1" passive line)
+					(alternate "SDMMC1_D2_M0" passive line)
+					(alternate "SPI1_MISO_M0" passive line)
+					(alternate "UART3_CTSN_M2" passive line)
+				)
+				(pin passive line
+					(at -36.83 13.97 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 13.97 180)
+					(length 3.81)
+					(name "GPIO1_C0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_TXD3_M1" passive line)
+					(alternate "GPIO1_C0_d" passive line)
+					(alternate "PDM0_SDI2_M2" passive line)
+					(alternate "PI1_CSN1_M0" passive line)
+					(alternate "PWM0_CH0_M1" passive line)
+					(alternate "SDMMC1_CMD_M0" passive line)
+					(alternate "UART3_TX_M2" passive line)
+				)
+				(pin bidirectional line
+					(at -36.83 10.16 0)
+					(length 3.81)
+					(name "SDMMC0_D2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN1_RX_M0" passive line)
+					(alternate "DSM_AUD_RP_M0" passive line)
+					(alternate "FSPI1_D2_M0" passive line)
+					(alternate "GPIO2_A2_d" passive line)
+					(alternate "I3C1_SCL_M1" passive line)
+					(alternate "JTAG_TCK_M0" passive line)
+					(alternate "SAI3_LRCK_M3" passive line)
+					(alternate "SPI0_CSN1_M1" passive line)
+					(alternate "UART5_RTSN_M2" passive line)
+				)
+				(pin passive line
+					(at 36.83 10.16 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -36.83 6.35 0)
+					(length 3.81)
+					(name "SDMMC0_D3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN1_TX_M0" passive line)
+					(alternate "DSM_AUD_RN_M0" passive line)
+					(alternate "FSPI1_D3_M0" passive line)
+					(alternate "GPIO2_A3_d" passive line)
+					(alternate "I3C1_SDA_M1" passive line)
+					(alternate "JTAG_TMS_M0" passive line)
+					(alternate "SAI3_SDI_M3" passive line)
+					(alternate "UART5_CTSN_M2" passive line)
+				)
+				(pin bidirectional line
+					(at 36.83 6.35 180)
+					(length 3.81)
+					(name "I2C6_SCL_M1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_PPSCLK_M1" passive line)
+					(alternate "FSPI1_CSN1_M1" passive line)
+					(alternate "FSPI1_RSTN_M1" passive line)
+					(alternate "GPIO1_C2_u" passive line)
+					(alternate "PWM1_CH2_M1" passive line)
+					(alternate "SDMMC1_PWREN_M0" passive line)
+					(alternate "SPI2_CSN1_M1" passive line)
+					(alternate "UART4_RTSN_M1" passive line)
+				)
+				(pin output line
+					(at -36.83 2.54 0)
+					(length 3.81)
+					(name "SDMMC0_CLK"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "FSPI1_CLK_M0" passive line)
+					(alternate "GPIO2_A5_d" passive line)
+					(alternate "I2C5_SCL_M0" passive line)
+					(alternate "I3C1_SDA_PU_M1" passive line)
+					(alternate "SAI3_SCLK_M3" passive line)
+					(alternate "SPI0_CLK_M1" passive line)
+					(alternate "TEST_CLK_OUT" passive line)
+					(alternate "UART5_TX_M2" passive line)
+				)
+				(pin bidirectional line
+					(at 36.83 2.54 180)
+					(length 3.81)
+					(name "I2C6_SDA_M1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_PPSTRIG_M1" passive line)
+					(alternate "FSPI1_CSN0_M1" passive line)
+					(alternate "GPIO1_C3_u" passive line)
+					(alternate "SDMMC1_DETN_M0" passive line)
+					(alternate "SPI2_CSN0_M1" passive line)
+					(alternate "UART4_CTSN_M1" passive line)
+				)
+				(pin bidirectional line
+					(at -36.83 -1.27 0)
+					(length 3.81)
+					(name "SDMMC0_CMD"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "FSPI1_CSN0_M0" passive line)
+					(alternate "GPIO2_A4_d" passive line)
+					(alternate "I2C5_SDA_M0" passive line)
+					(alternate "PWM2_CH4_M0" passive line)
+					(alternate "SAI3_SDO_M3" passive line)
+					(alternate "SPI0_CSN0_M1" passive line)
+					(alternate "UART5_RX_M2" passive line)
+				)
+				(pin bidirectional line
+					(at 36.83 -1.27 180)
+					(length 3.81)
+					(name "I2C8_SDA_M1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_RXD0_M1" passive line)
+					(alternate "FSPI1_D3_M1" passive line)
+					(alternate "GPIO1_C7_d" passive line)
+					(alternate "PDM0_SDI1_M2" passive line)
+					(alternate "UART2_RX_M0" passive line)
+				)
+				(pin bidirectional line
+					(at -36.83 -5.08 0)
+					(length 3.81)
+					(name "SDMMC0_D1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN0_TX_M0" passive line)
+					(alternate "DSM_AUD_LN_M0" passive line)
+					(alternate "FSPI1_D1_M0" passive line)
+					(alternate "GPIO2_A1_d" passive line)
+					(alternate "I2C8_SDA_M0" passive line)
+					(alternate "PWM2_CH3_M0" passive line)
+					(alternate "SAI3_MCLK_M3" passive line)
+					(alternate "SPI0_MISO_M1" passive line)
+					(alternate "UART0_TX_M1" passive line)
+					(alternate "UART7_TX_M2" passive line)
+				)
+				(pin bidirectional line
+					(at 36.83 -5.08 180)
+					(length 3.81)
+					(name "I2C8_SCL_M1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_TXCTL_M1" passive line)
+					(alternate "FSPI1_D2_M1" passive line)
+					(alternate "GPIO1_C6_d" passive line)
+					(alternate "PDM0_SDI0_M2" passive line)
+					(alternate "UART2_TX_M0" passive line)
+				)
+				(pin bidirectional line
+					(at -36.83 -8.89 0)
+					(length 3.81)
+					(name "SDMMC0_D0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAN0_RX_M0" passive line)
+					(alternate "DSM_AUD_LP_M0" passive line)
+					(alternate "FSPI1_D0_M0" passive line)
+					(alternate "GPIO2_A0_d" passive line)
+					(alternate "I2C8_SCL_M0" passive line)
+					(alternate "PWM2_CH2_M0" passive line)
+					(alternate "SPI0_MOSI_M1" passive line)
+					(alternate "UART0_RX_M1" passive line)
+					(alternate "UART7_RX_M2" passive line)
+				)
+				(pin output line
+					(at 36.83 -8.89 180)
+					(length 3.81)
+					(name "UART8_TX_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "56"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA3" passive line)
+					(alternate "FLEXBUS1_D5" passive line)
+					(alternate "GPIO3_C6_d" passive line)
+					(alternate "SAI1_LRCK_M1" passive line)
+					(alternate "SPI1_MOSI_M2" passive line)
+					(alternate "VO_EBC_SDDO5" passive line)
+					(alternate "VO_LCDC_D5" passive line)
+				)
+				(pin passive line
+					(at -36.83 -12.7 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "57"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 -12.7 180)
+					(length 3.81)
+					(name "UART8_RTSN_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "58"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA2" passive line)
+					(alternate "FLEXBUS1_D4" passive line)
+					(alternate "GPIO3_C7_d" passive line)
+					(alternate "SAI1_SCLK_M1" passive line)
+					(alternate "SPI1_CLK_M2" passive line)
+					(alternate "VO_EBC_SDDO4" passive line)
+					(alternate "VO_LCDC_D4" passive line)
+				)
+				(pin output line
+					(at -36.83 -16.51 0)
+					(length 3.81)
+					(name "SDMMC0_PWREN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "59"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "EDP_TX_HPDIN_M1" passive line)
+					(alternate "GPIO0_B6_d" passive line)
+					(alternate "HDMI_TX_HPDIN_M1" passive line)
+					(alternate "PWM1_CH2_M0" passive line)
+					(alternate "SDMMC1_DETN_M2" passive line)
+				)
+				(pin input line
+					(at 36.83 -16.51 180)
+					(length 3.81)
+					(name "UART8_RX_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "60"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA4" passive line)
+					(alternate "FLEXBUS1_D6" passive line)
+					(alternate "GPIO3_C5_d" passive line)
+					(alternate "PWM2_CH2_M3" passive line)
+					(alternate "SAI1_SDO0_M1" passive line)
+					(alternate "SPI1_MISO_M2" passive line)
+					(alternate "VO_EBC_SDDO6" passive line)
+					(alternate "VO_LCDC_D6" passive line)
+				)
+				(pin input line
+					(at -36.83 -20.32 0)
+					(length 3.81)
+					(name "SDMMC0_DETN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "61"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "GPIO0_A7_u" passive line)
+					(alternate "SPI2_CSN1_M0" passive line)
+				)
+				(pin passive line
+					(at 36.83 -20.32 180)
+					(length 3.81)
+					(name "UART8_CTSN_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "62"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA1" passive line)
+					(alternate "FLEXBUS1_D3" passive line)
+					(alternate "GPIO3_D0_d" passive line)
+					(alternate "PWM2_CH3_M3" passive line)
+					(alternate "SAI1_MCLK_M1" passive line)
+					(alternate "SPI1_CSN0_M2" passive line)
+					(alternate "VO_EBC_SDDO3" passive line)
+					(alternate "VO_LCDC_D3" passive line)
+				)
+				(pin output line
+					(at -36.83 -24.13 0)
+					(length 3.81)
+					(name "CAM_CLK1_OUT_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "63"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_INT0" passive line)
+					(alternate "FLEXBUS0_D13_M0" passive line)
+					(alternate "FLEXBUS1_CSN_M3" passive line)
+					(alternate "FLEXBUS1_D14_M0" passive line)
+					(alternate "GPIO4_A0_d" passive line)
+					(alternate "I2C7_SCL_M2" passive line)
+					(alternate "MIPI_TE_M2" passive line)
+					(alternate "SAI4_LRCK_M1" passive line)
+					(alternate "SPDIF_RX0_M1" passive line)
+					(alternate "SPI1_CSN1_M2" passive line)
+					(alternate "UART3_TX_M1" passive line)
+				)
+				(pin passive line
+					(at 36.83 -24.13 180)
+					(length 3.81)
+					(name "GPIO2_B7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "64"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_RXD2_M1" passive line)
+					(alternate "GPIO2_B7_d" passive line)
+					(alternate "I2C8_SDA_M2" passive line)
+					(alternate "SAI0_LRCK_M0" passive line)
+					(alternate "UART7_RX_M0" passive line)
+					(alternate "UART8_CTSN_M1" passive line)
+					(alternate "VI_CIF_D6" passive line)
+				)
+				(pin passive line
+					(at -36.83 -27.94 0)
+					(length 3.81)
+					(name "GPIO4_A1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "65"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAM_CLK2_OUT_M0" passive line)
+					(alternate "DSMC_INT2" passive line)
+					(alternate "FLEXBUS0_CSN_M1" passive line)
+					(alternate "FLEXBUS0_D14_M0" passive line)
+					(alternate "FLEXBUS1_D13_M0" passive line)
+					(alternate "GPIO4_A1_d" passive line)
+					(alternate "I2C7_SDA_M2" passive line)
+					(alternate "SAI4_SDO_M1" passive line)
+					(alternate "SPDIF_TX0_M1" passive line)
+					(alternate "UART3_RX_M1" passive line)
+					(alternate "VO_POST_EMPTY" passive line)
+				)
+				(pin passive line
+					(at 36.83 -27.94 180)
+					(length 3.81)
+					(name "GPIO2_B6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "66"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_RXD3_M1" passive line)
+					(alternate "ETH1_PTP_REFCLK_M1" passive line)
+					(alternate "GPIO2_B6_d" passive line)
+					(alternate "I2C8_SCL_M2" passive line)
+					(alternate "SAI0_SCLK_M0" passive line)
+					(alternate "UART7_TX_M0" passive line)
+					(alternate "UART8_RTSN_M1" passive line)
+					(alternate "VI_CIF_D7" passive line)
+				)
+				(pin output line
+					(at -36.83 -31.75 0)
+					(length 3.81)
+					(name "CAM_CLK0_OUT_M0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "67"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_RESETN" passive line)
+					(alternate "FLEXBUS0_D15_M0" passive line)
+					(alternate "FLEXBUS1_CSN_M1" passive line)
+					(alternate "FLEXBUS1_D12_M0" passive line)
+					(alternate "GPIO3_D7_d" passive line)
+					(alternate "PWM2_CH7_M3" passive line)
+					(alternate "SAI4_SCLK_M1" passive line)
+					(alternate "SPI3_CSN1_M1" passive line)
+					(alternate "UART5_RTSN_M0" passive line)
+					(alternate "VO_EBC_SDOE" passive line)
+					(alternate "VO_LCDC_CLK" passive line)
+				)
+				(pin passive line
+					(at 36.83 -31.75 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "68"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -36.83 -35.56 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "69"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 36.83 -35.56 180)
+					(length 3.81)
+					(name "GPIO3_D1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "70"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_CSN2" passive line)
+					(alternate "ETH0_RXCLK_M0" passive line)
+					(alternate "FLEXBUS0_D11" passive line)
+					(alternate "FLEXBUS1_CSN_M2" passive line)
+					(alternate "GPIO3_D1_d" passive line)
+					(alternate "I3C1_SDA_PU_M2" passive line)
+					(alternate "SAI2_MCLK_M2" passive line)
+					(alternate "SPI4_CLK_M1" passive line)
+					(alternate "VO_EBC_SDDO2" passive line)
+					(alternate "VO_LCDC_D2" passive line)
+				)
+				(pin passive line
+					(at -36.83 -39.37 0)
+					(length 3.81)
+					(name "GPIO2_D1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "71"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_RXD0_M0" passive line)
+					(alternate "GPIO2_D1_d" passive line)
+					(alternate "I2C6_SDA_M2" passive line)
+					(alternate "PWM2_CH1_M2" passive line)
+					(alternate "SAI4_SDO_M3" passive line)
+					(alternate "UART4_RX_M0" passive line)
+				)
+				(pin passive line
+					(at 36.83 -39.37 180)
+					(length 3.81)
+					(name "GPIO3_B2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "72"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA11" passive line)
+					(alternate "ETH0_RXD0_M0" passive line)
+					(alternate "FLEXBUS0_D3" passive line)
+					(alternate "GPIO3_B2_d" passive line)
+					(alternate "I2C8_SDA_M3" passive line)
+					(alternate "PDM1_SDI1_M2" passive line)
+					(alternate "UART9_RX_M1" passive line)
+					(alternate "VO_EBC_SDCE1" passive line)
+					(alternate "VO_LCDC_D17" passive line)
+				)
+				(pin passive line
+					(at -36.83 -43.18 0)
+					(length 3.81)
+					(name "GPIO2_D2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "73"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAM_CLK0_OUT_M1" passive line)
+					(alternate "ETH1_RXD1_M0" passive line)
+					(alternate "GPIO2_D2_d" passive line)
+					(alternate "I3C1_SCL_M0" passive line)
+					(alternate "PWM2_CH2_M2" passive line)
+					(alternate "SAI4_MCLK_M3" passive line)
+					(alternate "UART6_TX_M1" passive line)
+				)
+				(pin passive line
+					(at 36.83 -43.18 180)
+					(length 3.81)
+					(name "GPIO3_A7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "74"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA13" passive line)
+					(alternate "ETH0_RXCTL_M0" passive line)
+					(alternate "FLEXBUS0_D5" passive line)
+					(alternate "GPIO3_A7_d" passive line)
+					(alternate "PDM1_CLK1_M2" passive line)
+					(alternate "UART10_RTSN_M0" passive line)
+					(alternate "UART1_TX_M2" passive line)
+					(alternate "VO_EBC_VCOM" passive line)
+					(alternate "VO_LCDC_D20" passive line)
+				)
+				(pin passive line
+					(at -36.83 -46.99 0)
+					(length 3.81)
+					(name "GPIO2_D3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "75"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_RXCTL_M0" passive line)
+					(alternate "GPIO2_D3_d" passive line)
+					(alternate "I3C1_SDA_M0" passive line)
+					(alternate "PWM2_CH3_M2" passive line)
+					(alternate "UART6_RX_M1" passive line)
+				)
+				(pin passive line
+					(at 36.83 -46.99 180)
+					(length 3.81)
+					(name "GPIO3_B1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "76"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA12" passive line)
+					(alternate "ETH0_RXD1_M0" passive line)
+					(alternate "FLEXBUS0_D4" passive line)
+					(alternate "GPIO3_B1_d" passive line)
+					(alternate "PDM1_CLK0_M2" passive line)
+					(alternate "PWM1_CH3_M3" passive line)
+					(alternate "SPI4_CSN0_M1" passive line)
+					(alternate "UART10_TX_M0" passive line)
+					(alternate "VO_EBC_SDCE2" passive line)
+					(alternate "VO_LCDC_D18" passive line)
+				)
+				(pin passive line
+					(at -36.83 -50.8 0)
+					(length 3.81)
+					(name "GPIO2_C1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "77"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_PPSCLK_M1" passive line)
+					(alternate "ETH1_RXD3_M0" passive line)
+					(alternate "GPIO2_C1_d" passive line)
+					(alternate "PDM1_CLK1_M0" passive line)
+					(alternate "PWM1_CH1_M2" passive line)
+					(alternate "SAI2_MCLK_M1" passive line)
+					(alternate "SPI1_CSN1_M1" passive line)
+					(alternate "UART9_TX_M0" passive line)
+					(alternate "VI_CIF_D4" passive line)
+				)
+				(pin passive line
+					(at 36.83 -50.8 180)
+					(length 3.81)
+					(name "GPIO3_D3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "78"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_CSN0" passive line)
+					(alternate "ETH0_RXD2_M0" passive line)
+					(alternate "FLEXBUS1_D2" passive line)
+					(alternate "GPIO3_D3_d" passive line)
+					(alternate "I3C1_SCL_M2" passive line)
+					(alternate "PWM2_CH5_M3" passive line)
+					(alternate "SAI2_SDO_M2" passive line)
+					(alternate "UART2_CTSN_M2" passive line)
+					(alternate "VO_EBC_SDDO0" passive line)
+					(alternate "VO_LCDC_D0" passive line)
+				)
+				(pin passive line
+					(at -36.83 -54.61 0)
+					(length 3.81)
+					(name "GPIO2_C0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "79"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_PTP_REFCLK_M1" passive line)
+					(alternate "ETH1_RXD2_M0" passive line)
+					(alternate "GPIO2_C0_d" passive line)
+					(alternate "PDM1_SDI1_M0" passive line)
+					(alternate "PWM1_CH0_M2" passive line)
+					(alternate "UART9_RX_M0" passive line)
+					(alternate "VI_CIF_D5" passive line)
+				)
+				(pin passive line
+					(at 36.83 -54.61 180)
+					(length 3.81)
+					(name "GPIO3_D2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "80"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_CSN3" passive line)
+					(alternate "ETH0_RXD3_M0" passive line)
+					(alternate "FLEXBUS0_CSN_M3" passive line)
+					(alternate "FLEXBUS0_D12" passive line)
+					(alternate "FLEXBUS1_D15_M0" passive line)
+					(alternate "GPIO3_D2_d" passive line)
+					(alternate "I3C1_SDA_M2" passive line)
+					(alternate "PWM2_CH4_M3" passive line)
+					(alternate "SAI2_SDI_M2" passive line)
+					(alternate "SPI4_CSN1_M1" passive line)
+					(alternate "UART2_RTSN_M2" passive line)
+					(alternate "VO_EBC_SDDO1" passive line)
+					(alternate "VO_LCDC_D1" passive line)
+				)
+				(pin passive line
+					(at -36.83 -58.42 0)
+					(length 3.81)
+					(name "GPIO2_C2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "81"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH0_PPSTRIG_M1" passive line)
+					(alternate "ETH1_RXCLK_M0" passive line)
+					(alternate "GPIO2_C2_d" passive line)
+					(alternate "PDM1_SDI2_M0" passive line)
+					(alternate "PWM1_CH2_M2" passive line)
+					(alternate "SAI2_SCLK_M1" passive line)
+					(alternate "SPI1_MOSI_M1" passive line)
+					(alternate "UART11_CTSN_M1" passive line)
+					(alternate "VI_CIF_D3" passive line)
+				)
+				(pin passive line
+					(at 36.83 -58.42 180)
+					(length 3.81)
+					(name "GPIO3_B0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "82"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_CSN1" passive line)
+					(alternate "ETH0_MCLK_M0" passive line)
+					(alternate "FLEXBUS0_D8" passive line)
+					(alternate "GPIO3_B0_d" passive line)
+					(alternate "PWM0_CH0_M3" passive line)
+					(alternate "SAI4_MCLK_M1" passive line)
+					(alternate "SPI2_MOSI_M2" passive line)
+					(alternate "UART10_RX_M0" passive line)
+					(alternate "VO_EBC_SDCE3" passive line)
+					(alternate "VO_LCDC_D19" passive line)
+				)
+				(pin passive line
+					(at -36.83 -62.23 0)
+					(length 3.81)
+					(name "GPIO2_D7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "83"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "CAM_CLK2_OUT_M1" passive line)
+					(alternate "ETH1_MCLK_M0" passive line)
+					(alternate "ETH_CLK0_25M_OUT_M1" passive line)
+					(alternate "GPIO2_D7_d" passive line)
+					(alternate "PWM2_CH7_M2" passive line)
+					(alternate "SAI0_SDO3_M0" passive line)
+					(alternate "SPDIF_TX0_M2" passive line)
+					(alternate "SPI3_CSN1_M0" passive line)
+					(alternate "UART9_CTSN_M0" passive line)
+				)
+				(pin passive line
+					(at 36.83 -62.23 180)
+					(length 3.81)
+					(name "GPIO3_B6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "84"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DQS1" passive line)
+					(alternate "ETH0_TXCLK_M0" passive line)
+					(alternate "FLEXBUS0_CLK" passive line)
+					(alternate "GPIO3_B6_d" passive line)
+					(alternate "PWM0_CH1_M3" passive line)
+					(alternate "SPI3_CSN0_M1" passive line)
+					(alternate "VO_EBC_SDDO13" passive line)
+					(alternate "VO_LCDC_D13" passive line)
+				)
+				(pin passive line
+					(at -36.83 -66.04 0)
+					(length 3.81)
+					(name "GPIO2_C4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "85"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_TXD3_M0" passive line)
+					(alternate "GPIO2_C4_d" passive line)
+					(alternate "PDM1_SDI0_M0" passive line)
+					(alternate "PWM1_CH3_M2" passive line)
+					(alternate "SAI2_SDO_M1" passive line)
+					(alternate "SPI1_CSN0_M1" passive line)
+					(alternate "UART11_TX_M1" passive line)
+					(alternate "VI_CIF_D1" passive line)
+				)
+				(pin passive line
+					(at 36.83 -66.04 180)
+					(length 3.81)
+					(name "GPIO3_B3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "86"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA10" passive line)
+					(alternate "ETH0_TXCTL_M0" passive line)
+					(alternate "FLEXBUS0_D2" passive line)
+					(alternate "GPIO3_B3_d" passive line)
+					(alternate "I2C8_SCL_M3" passive line)
+					(alternate "PDM1_SDI0_M2" passive line)
+					(alternate "UART9_TX_M1" passive line)
+					(alternate "VO_EBC_SDCE0" passive line)
+					(alternate "VO_LCDC_D16" passive line)
+				)
+				(pin passive line
+					(at -36.83 -69.85 0)
+					(length 3.81)
+					(name "GPIO2_C5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "87"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_TXCLK_M0" passive line)
+					(alternate "GPIO2_C5_d" passive line)
+					(alternate "PDM1_CLK0_M0" passive line)
+					(alternate "PWM1_CH4_M2" passive line)
+					(alternate "SAI2_SDI_M1" passive line)
+					(alternate "SPI1_CLK_M1" passive line)
+					(alternate "UART11_RX_M1" passive line)
+					(alternate "VI_CIF_D0" passive line)
+				)
+				(pin passive line
+					(at 36.83 -69.85 180)
+					(length 3.81)
+					(name "GPIO3_B5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "88"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA8" passive line)
+					(alternate "ETH0_TXD0_M0" passive line)
+					(alternate "FLEXBUS0_D0" passive line)
+					(alternate "GPIO3_B5_d" passive line)
+					(alternate "PWM1_CH5_M3" passive line)
+					(alternate "SPDIF_TX1_M0" passive line)
+					(alternate "UART9_CTSN_M1" passive line)
+					(alternate "VO_EBC_SDDO14" passive line)
+					(alternate "VO_LCDC_D14" passive line)
+				)
+				(pin passive line
+					(at -36.83 -73.66 0)
+					(length 3.81)
+					(name "GPIO2_C3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "89"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_TXD2_M0" passive line)
+					(alternate "GPIO2_C3_d" passive line)
+					(alternate "PDM1_SDI3_M0" passive line)
+					(alternate "PWM0_CH0_M2" passive line)
+					(alternate "SAI2_LRCK_M1" passive line)
+					(alternate "SPI1_MISO_M1" passive line)
+					(alternate "UART11_RTSN_M1" passive line)
+					(alternate "VI_CIF_D2" passive line)
+				)
+				(pin passive line
+					(at 36.83 -73.66 180)
+					(length 3.81)
+					(name "GPIO3_C3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "90"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_INT3" passive line)
+					(alternate "ETH0_TXD2_M0" passive line)
+					(alternate "FLEXBUS0_CSN_M2" passive line)
+					(alternate "FLEXBUS0_D10" passive line)
+					(alternate "GPIO3_C3_d" passive line)
+					(alternate "I2C9_SDA_M3" passive line)
+					(alternate "PWM2_CH1_M3" passive line)
+					(alternate "SAI2_LRCK_M2" passive line)
+					(alternate "SPI4_MOSI_M1" passive line)
+					(alternate "UART11_CTSN_M0" passive line)
+					(alternate "VO_EBC_SDDO8" passive line)
+					(alternate "VO_LCDC_D8" passive line)
+				)
+				(pin passive line
+					(at -36.83 -77.47 0)
+					(length 3.81)
+					(name "GPIO2_C7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "91"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_TXD1_M0" passive line)
+					(alternate "GPIO2_C7_d" passive line)
+					(alternate "I2C5_SDA_M2" passive line)
+					(alternate "PWM0_CH1_M2" passive line)
+					(alternate "SAI4_LRCK_M3" passive line)
+					(alternate "UART4_RTSN_M0" passive line)
+				)
+				(pin passive line
+					(at 36.83 -77.47 180)
+					(length 3.81)
+					(name "GPIO3_B4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "92"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA9" passive line)
+					(alternate "ETH0_TXD1_M0" passive line)
+					(alternate "FLEXBUS0_D1" passive line)
+					(alternate "GPIO3_B4_d" passive line)
+					(alternate "PWM1_CH4_M3" passive line)
+					(alternate "SPDIF_RX1_M0" passive line)
+					(alternate "UART9_RTSN_M1" passive line)
+					(alternate "VO_EBC_SDDO15" passive line)
+					(alternate "VO_LCDC_D15" passive line)
+				)
+				(pin passive line
+					(at -36.83 -81.28 0)
+					(length 3.81)
+					(name "GPIO2_C6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "93"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_TXD0_M0" passive line)
+					(alternate "GPIO2_C6_d" passive line)
+					(alternate "I2C5_SCL_M2" passive line)
+					(alternate "PWM1_CH5_M2" passive line)
+					(alternate "SAI4_SCLK_M3" passive line)
+					(alternate "UART4_CTSN_M0" passive line)
+				)
+				(pin passive line
+					(at 36.83 -81.28 180)
+					(length 3.81)
+					(name "GPIO3_C2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "94"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_INT1" passive line)
+					(alternate "ETH0_TXD3_M0" passive line)
+					(alternate "FLEXBUS0_D9" passive line)
+					(alternate "GPIO3_C2_d" passive line)
+					(alternate "I2C9_SCL_M3" passive line)
+					(alternate "PWM2_CH0_M3" passive line)
+					(alternate "SAI2_SCLK_M2" passive line)
+					(alternate "SPI4_MISO_M1" passive line)
+					(alternate "UART11_RTSN_M0" passive line)
+					(alternate "VO_EBC_SDDO9" passive line)
+					(alternate "VO_LCDC_D9" passive line)
+				)
+				(pin passive line
+					(at -36.83 -85.09 0)
+					(length 3.81)
+					(name "GPIO2_D0"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "95"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_TXCTL_M0" passive line)
+					(alternate "GPIO2_D0_d" passive line)
+					(alternate "I2C6_SCL_M2" passive line)
+					(alternate "PWM2_CH0_M2" passive line)
+					(alternate "SAI4_SDI_M3" passive line)
+					(alternate "UART4_TX_M0" passive line)
+				)
+				(pin passive line
+					(at 36.83 -85.09 180)
+					(length 3.81)
+					(name "GPIO4_B1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "96"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "FLEXBUS1_D14_M1" passive line)
+					(alternate "GPIO4_B1_d" passive line)
+					(alternate "PDM1_SDI2_M1" passive line)
+					(alternate "SAI1_SDI2_M0" passive line)
+					(alternate "SAI1_SDO2_M0" passive line)
+					(alternate "SPI4_MOSI_M2" passive line)
+					(alternate "UART2_CTSN_M1" passive line)
+					(alternate "UART5_RX_M1" passive line)
+					(alternate "UART6_CTSN_M0" passive line)
+				)
+				(pin passive line
+					(at -36.83 -88.9 0)
+					(length 3.81)
+					(name "GPIO2_D4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "97"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_MDC_M0" passive line)
+					(alternate "GPIO2_D4_d" passive line)
+					(alternate "I2C9_SDA_M2" passive line)
+					(alternate "ISP_PRELIGHT_TRIG_M0" passive line)
+					(alternate "PWM2_CH4_M2" passive line)
+					(alternate "UART6_RTSN_M1" passive line)
+				)
+				(pin passive line
+					(at 36.83 -88.9 180)
+					(length 3.81)
+					(name "GPIO3_A6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "98"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA14" passive line)
+					(alternate "ETH0_MDC_M0" passive line)
+					(alternate "FLEXBUS0_D6" passive line)
+					(alternate "GPIO3_A6_d" passive line)
+					(alternate "PDM1_SDI2_M2" passive line)
+					(alternate "PWM1_CH2_M3" passive line)
+					(alternate "UART10_CTSN_M0" passive line)
+					(alternate "UART1_RX_M2" passive line)
+					(alternate "VO_EBC_GDOE" passive line)
+					(alternate "VO_LCDC_D21" passive line)
+				)
+				(pin passive line
+					(at -36.83 -92.71 0)
+					(length 3.81)
+					(name "GPIO2_D5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "99"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "ETH1_MDIO_M0" passive line)
+					(alternate "GPIO2_D5_d" passive line)
+					(alternate "I2C9_SCL_M2" passive line)
+					(alternate "ISP_FLASH_TRIGOUT_M0" passive line)
+					(alternate "PWM2_CH5_M2" passive line)
+					(alternate "UART6_CTSN_M1" passive line)
+				)
+				(pin passive line
+					(at 36.83 -92.71 180)
+					(length 3.81)
+					(name "GPIO3_A5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "100"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(alternate "DSMC_DATA15" passive line)
+					(alternate "ETH0_MDIO_M0" passive line)
+					(alternate "FLEXBUS0_D7" passive line)
+					(alternate "GPIO3_A5_d" passive line)
+					(alternate "PDM1_SDI3_M2" passive line)
+					(alternate "PWM1_CH1_M3" passive line)
+					(alternate "SPI2_CSN1_M2" passive line)
+					(alternate "UART1_RTSN_M2" passive line)
+					(alternate "VO_EBC_GDSP" passive line)
+					(alternate "VO_LCDC_D22" passive line)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 14 28)
+		(end 178 340)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0702fc9d-bb36-43c7-9436-009e25c86584")
+	)
+	(rectangle
+		(start 366 263)
+		(end 580 365)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5168177d-5611-4bc1-8b16-243eef14bcb6")
+	)
+	(rectangle
+		(start 188 28)
+		(end 356 340)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "73d94a16-0465-408d-a4f9-d5969a728ff6")
+	)
+	(rectangle
+		(start 366 28)
+		(end 580 113)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d5265719-2768-4f80-8121-9c0fbd49ac53")
+	)
+	(text "相机上电、停流与隔离顺序详见《接线与上电说明》。"
+		(exclude_from_sim no)
+		(at 374 342 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "06b9705e-c59d-4f26-9fcf-1df6127f77cd")
+	)
+	(text "UART0 调试、USB 2.0 与启动按键 → 第 3 页"
+		(exclude_from_sim no)
+		(at 18 261 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "06e54fef-2c4f-4e6c-96b8-dee79f5eac6f")
+	)
+	(text "SPI0 与 PPS 同步 → 第 1 页 MCU 及缓冲器"
+		(exclude_from_sim no)
+		(at 18 269 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "082ec6d7-0f57-41f9-840b-30b9e637ff4f")
+	)
+	(text "CSI0 的 D/C-PHY 配为 D-PHY 模式。"
+		(exclude_from_sim no)
+		(at 18 285 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "0c069325-914a-4998-98b2-923f32bc3d7a")
+	)
+	(text "相机时钟 → 第 1 页 U501 的 3.3 V 输入侧"
+		(exclude_from_sim no)
+		(at 196 285 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "192a51b0-51f6-43c8-a949-8d01b1a06297")
+	)
+	(text "载板 MCU_3V3 由第 1 页 U6 单独降压产生。"
+		(exclude_from_sim no)
+		(at 374 92 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "1ede82d0-ea5e-4dfd-9f31-1cd0b0a3ee47")
+	)
+	(text "功能实现 · J1 图像、同步与控制"
+		(exclude_from_sim no)
+		(at 17 32 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "20c27794-3def-42c7-b87c-e46fd17dc450")
+	)
+	(text "同名全局网络标签在各页电气相连；芯片引脚名和网络标识用于对照器件资料。"
+		(exclude_from_sim no)
+		(at 18 352 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "264652d6-113e-45ba-8ba9-028942855760")
+	)
+	(text "依据 Firefly 规格书 V1.1（2026-09-22），第 6～18 页。"
+		(exclude_from_sim no)
+		(at 374 292 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "33ad694a-6f01-4414-9dd0-a13adf8c4ab2")
+	)
+	(text "安装孔直径 2 mm，孔距 34 × 34 mm，见规格书第 5 页。"
+		(exclude_from_sim no)
+		(at 374 332 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "34e333a0-1bf9-4a89-a04f-b25a80222840")
+	)
+	(text "ICORE-3576Q38 核心板互连与相机保护"
+		(exclude_from_sim no)
+		(at 12 14 0)
+		(effects
+			(font
+				(size 2.8 2.8)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "3516ff16-b44d-431b-bbe7-7c744767e4bc")
+	)
+	(text "J2-20 输出 SOM_1V8_S3，输出上限为 500 mA。"
+		(exclude_from_sim no)
+		(at 374 74 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "381a0e34-62be-4c0b-ad08-64677a33181d")
+	)
+	(text "I²C6 / I²C8 → 第 1 页相机隔离开关 U504"
+		(exclude_from_sim no)
+		(at 196 277 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "3a3aa9cf-20cd-4168-9aef-28ba46ec40e3")
+	)
+	(text "J2-25 / 27 输出 SOM_3V3_S3，两脚共享 500 mA。"
+		(exclude_from_sim no)
+		(at 374 65 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "4023f5bf-13cc-4fc9-9d90-301c7276dd0c")
+	)
+	(text "J2-29 复位脚工作在 1.8 V 域。"
+		(exclude_from_sim no)
+		(at 196 293 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "454558a6-2d85-4799-a782-91c56cda8e23")
+	)
+	(text "UART8 → 第 1 页飞控 MAVLink 接口"
+		(exclude_from_sim no)
+		(at 196 269 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "57d4252a-9638-458b-988b-eb1042806237")
+	)
+	(text "核心板外形为 38 × 38 mm。"
+		(exclude_from_sim no)
+		(at 374 322 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "61ef336d-6fd6-40dd-aba2-f3a421394bf9")
+	)
+	(text "开机与复位 → 第 3 页；SDMMC0 引脚留空。"
+		(exclude_from_sim no)
+		(at 196 261 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "673ed89f-7eda-4f48-b417-7416987c0e11")
+	)
+	(text "J1、J2 各 100 针，按原厂引脚定义列逐针对应。"
+		(exclude_from_sim no)
+		(at 374 282 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "805ef865-48ad-4ced-94dc-a1d55e9a2c9d")
+	)
+	(text "功能实现 · J2 电源与通信"
+		(exclude_from_sim no)
+		(at 195 32 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "900a286e-2eed-43a1-b9c8-d5cdb84cd6a2")
+	)
+	(text "相机复位、三轨使能与 CSI → 第 1 页"
+		(exclude_from_sim no)
+		(at 18 277 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "90f1b645-4a9a-404b-82b1-8136f436fa28")
+	)
+	(text "布局前核对 1 脚方向、两座相对坐标及板对板高度。"
+		(exclude_from_sim no)
+		(at 374 312 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "9b4500ab-2426-4489-8acb-2bd30adc58cb")
+	)
+	(text "电源 · 核心板输入与 S3 输出"
+		(exclude_from_sim no)
+		(at 374 33 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "a1f5c786-0b05-45a9-8eb5-b466d3612d9d")
+	)
+	(text "S3 的 3.3 V 为下方 U380 与接口缓冲供电。"
+		(exclude_from_sim no)
+		(at 374 83 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "a9c61c15-ed83-4175-a189-ef3e50e7ae49")
+	)
+	(text "连接器、装配与资料依据"
+		(exclude_from_sim no)
+		(at 374 268 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "aee33950-efe3-48ce-ab37-3976f5e67b43")
+	)
+	(text "J2 接口用途"
+		(exclude_from_sim no)
+		(at 196 251 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "b1c56b9a-32d2-473c-8eb8-962ce896951a")
+	)
+	(text "USB 固定设备模式，J1-20（GPIO0_C4）留空。"
+		(exclude_from_sim no)
+		(at 18 317 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "c6fe2a90-521d-473e-a466-221d5f242bbb")
+	)
+	(text "J2-1～9 全部接 VCC_5V0，由第 3 页 U37 降压供电。"
+		(exclude_from_sim no)
+		(at 374 47 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "c8412ae1-de62-463f-9c57-a5da924db159")
+	)
+	(text "CSI1 使用完整四数据通道 D-PHY。"
+		(exclude_from_sim no)
+		(at 18 293 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "ccb83076-1851-421b-bd49-5c5d8059bc28")
+	)
+	(text "J1 接口用途"
+		(exclude_from_sim no)
+		(at 18 251 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "d1979dd3-1233-42fe-a6e4-a7c8ec000796")
+	)
+	(text "核心板输入工作范围为 4.75～5.25 V。"
+		(exclude_from_sim no)
+		(at 374 56 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "d395a7bd-c9c2-4705-ac5a-5e98aa4df306")
+	)
+	(text "J1-7 / 9 分别接 BOOT / RECOVERY 独立 ADC。"
+		(exclude_from_sim no)
+		(at 18 301 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "d65ddf30-49da-429e-ab9a-e33879e0ad84")
+	)
+	(text "J2-18 在标准核心板内部供电，本设计留空。"
+		(exclude_from_sim no)
+		(at 196 301 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "d86edf30-d2d4-432d-a023-c7b2a4514689")
+	)
+	(text "J1-18 在原厂表中命名不一致，本设计留空。"
+		(exclude_from_sim no)
+		(at 18 309 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "e56ddbf3-1d3f-4e46-8557-6c1c5b8ccd01")
+	)
+	(text "载板配对座的具体料号和封装仍待原厂机械资料确认。"
+		(exclude_from_sim no)
+		(at 374 302 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "e864e820-f93d-4c5a-88e1-480f560a87ba")
+	)
+	(no_connect
+		(at 62.23 85.09)
+		(uuid "00030b8b-2cca-597a-a585-fef4101be5fe")
+	)
+	(no_connect
+		(at 311.15 214.63)
+		(uuid "00255cd1-8653-5e8b-9a7d-7d2d4020f619")
+	)
+	(no_connect
+		(at 237.49 115.57)
+		(uuid "05aa7adc-3d7b-5793-9897-6b70f69a3ecd")
+	)
+	(no_connect
+		(at 237.49 210.82)
+		(uuid "06463340-db4c-5fc4-8348-dc2da50ee044")
+	)
+	(no_connect
+		(at 237.49 104.14)
+		(uuid "07fbaf27-3541-53d7-96f6-df8e7e6c49ff")
+	)
+	(no_connect
+		(at 311.15 226.06)
+		(uuid "0b1103f0-8a03-5882-82d5-e68ad3bc26bc")
+	)
+	(no_connect
+		(at 311.15 119.38)
+		(uuid "1764a929-a5ec-5a9e-8185-0b24132088e3")
+	)
+	(no_connect
+		(at 311.15 187.96)
+		(uuid "1847b065-a61a-551e-90fa-887d33f0d946")
+	)
+	(no_connect
+		(at 237.49 161.29)
+		(uuid "1b174432-e05f-4b80-b5ba-5ae87b55a1cd")
+	)
+	(no_connect
+		(at 135.89 66.04)
+		(uuid "1ddb60bb-d1dd-498e-b427-670b75e64d38")
+	)
+	(no_connect
+		(at 135.89 111.76)
+		(uuid "1ec92f46-3e97-5bac-919e-3910cc0bfd10")
+	)
+	(no_connect
+		(at 135.89 62.23)
+		(uuid "1f2d7722-ccc5-4082-bba6-f619d7f6d237")
+	)
+	(no_connect
+		(at 237.49 168.91)
+		(uuid "202ac123-0590-5908-9189-10942b763442")
+	)
+	(no_connect
+		(at 135.89 210.82)
+		(uuid "21c3a70f-9413-5dfd-816b-06a3e17a37e9")
+	)
+	(no_connect
+		(at 311.15 207.01)
+		(uuid "220b942a-bcbd-5e86-9d90-f42ef48a911e")
+	)
+	(no_connect
+		(at 135.89 172.72)
+		(uuid "22f657fa-7361-59bf-883e-87f8a4335a04")
+	)
+	(no_connect
+		(at 135.89 54.61)
+		(uuid "23d42024-db6d-41f4-b3ff-cc751d4fefca")
+	)
+	(no_connect
+		(at 62.23 119.38)
+		(uuid "24d7fde7-c064-5da6-a168-edb3181221b8")
+	)
+	(no_connect
+		(at 311.15 176.53)
+		(uuid "2c85f3ac-3829-532c-88fc-1dcab16dbc2e")
+	)
+	(no_connect
+		(at 135.89 161.29)
+		(uuid "2ffdc8b5-115f-5e70-b25d-1e6b2b519480")
+	)
+	(no_connect
+		(at 237.49 203.2)
+		(uuid "315ade79-dcca-53d0-a8be-3e9de5feb99a")
+	)
+	(no_connect
+		(at 237.49 222.25)
+		(uuid "318819d9-60f8-51a6-a1dc-ff1cd0e81bce")
+	)
+	(no_connect
+		(at 311.15 222.25)
+		(uuid "32031794-4d8c-535b-a8be-553629504520")
+	)
+	(no_connect
+		(at 135.89 153.67)
+		(uuid "3410f6a9-fe8e-5644-8040-92ba24f67d43")
+	)
+	(no_connect
+		(at 62.23 138.43)
+		(uuid "38a8ab19-c911-5553-ad92-33135c545455")
+	)
+	(no_connect
+		(at 62.23 100.33)
+		(uuid "425ca39f-ee1d-5840-a8a2-a15194fb67cc")
+	)
+	(no_connect
+		(at 237.49 85.09)
+		(uuid "468edde2-2576-5ed5-a5e3-43af0daf5393")
+	)
+	(no_connect
+		(at 311.15 161.29)
+		(uuid "47f491fd-853d-541e-9205-50717c760403")
+	)
+	(no_connect
+		(at 311.15 199.39)
+		(uuid "485921ca-5dc7-54e9-9afa-d99aa2585832")
+	)
+	(no_connect
+		(at 237.49 149.86)
+		(uuid "4cb84733-cda3-4ee5-ba8c-cb39084c431c")
+	)
+	(no_connect
+		(at 311.15 123.19)
+		(uuid "54330b13-c33d-51de-9052-0d778ef98725")
+	)
+	(no_connect
+		(at 135.89 157.48)
+		(uuid "5531f92e-5b1a-5dd5-b253-821826bcf460")
+	)
+	(no_connect
+		(at 311.15 210.82)
+		(uuid "554cfb71-1ca8-5528-8394-52e053955613")
+	)
+	(no_connect
+		(at 135.89 115.57)
+		(uuid "5756db4f-4c75-5b4c-8699-38db17bb8a69")
+	)
+	(no_connect
+		(at 237.49 195.58)
+		(uuid "58eee860-3231-54fc-b1fb-d4c989b05229")
+	)
+	(no_connect
+		(at 135.89 58.42)
+		(uuid "5adfcec3-be05-4801-9d4f-0cd69a29e7e6")
+	)
+	(no_connect
+		(at 62.23 226.06)
+		(uuid "5b83a9b6-fee2-53c2-b3d2-61f44af9ea1c")
+	)
+	(no_connect
+		(at 237.49 119.38)
+		(uuid "5d08edd4-1a07-57d7-a9dc-3ed1cbc4f3a8")
+	)
+	(no_connect
+		(at 62.23 207.01)
+		(uuid "629f3272-9a85-5aa1-9e7e-d8b711b66147")
+	)
+	(no_connect
+		(at 237.49 199.39)
+		(uuid "6339a64e-6e48-5f13-8bba-f0a01fd94aad")
+	)
+	(no_connect
+		(at 237.49 226.06)
+		(uuid "6862bbbf-878f-5e0a-8525-75ad722516f8")
+	)
+	(no_connect
+		(at 237.49 233.68)
+		(uuid "6acf47de-3858-5a6d-b68a-a6956f014744")
+	)
+	(no_connect
+		(at 311.15 127)
+		(uuid "6b958a79-6ecf-536b-a823-9cd812475d4b")
+	)
+	(no_connect
+		(at 62.23 222.25)
+		(uuid "6e64780d-95ee-5532-94f6-55ce5ab78ecd")
+	)
+	(no_connect
+		(at 311.15 180.34)
+		(uuid "71a7f7cb-583f-5d6c-bec8-9012e5a354f6")
+	)
+	(no_connect
+		(at 135.89 207.01)
+		(uuid "7544e645-87b3-5771-b053-3a7409494fba")
+	)
+	(no_connect
+		(at 237.49 123.19)
+		(uuid "78c61982-e525-5873-840c-ee2c4eaf14be")
+	)
+	(no_connect
+		(at 237.49 191.77)
+		(uuid "79e33576-025f-5582-a139-010ca7a702e6")
+	)
+	(no_connect
+		(at 135.89 180.34)
+		(uuid "7ac2659f-9276-52b5-9fff-66f9f9596b45")
+	)
+	(no_connect
+		(at 62.23 66.04)
+		(uuid "7cdb043c-0aaa-5e2c-a1e7-ab060b5b6c3c")
+	)
+	(no_connect
+		(at 62.23 73.66)
+		(uuid "7d5bda4b-7159-5094-a961-0fa4b8522845")
+	)
+	(no_connect
+		(at 62.23 127)
+		(uuid "7f67e5a3-d185-5f84-8745-e42c9aaabbea")
+	)
+	(no_connect
+		(at 237.49 184.15)
+		(uuid "8071e9b0-d10d-5d9b-84db-b86bfecec7f6")
+	)
+	(no_connect
+		(at 237.49 214.63)
+		(uuid "834210cf-6b11-5c77-929e-91f0683cb3a0")
+	)
+	(no_connect
+		(at 135.89 165.1)
+		(uuid "8438b0af-c657-50d7-90bf-40c2d9474d77")
+	)
+	(no_connect
+		(at 62.23 111.76)
+		(uuid "86f83800-2550-5d63-85b1-1449fd75499d")
+	)
+	(no_connect
+		(at 311.15 184.15)
+		(uuid "899a0a6d-5758-5340-8ac3-3efe9fb69220")
+	)
+	(no_connect
+		(at 311.15 218.44)
+		(uuid "8a0e8ab6-2bd0-53ca-aade-7ab153b301ef")
+	)
+	(no_connect
+		(at 62.23 229.87)
+		(uuid "8af2c9d2-5732-5886-a2df-292cf7557ee6")
+	)
+	(no_connect
+		(at 311.15 153.67)
+		(uuid "8e72d7c1-9e0a-5d57-b78e-3ee5aa58ec30")
+	)
+	(no_connect
+		(at 237.49 107.95)
+		(uuid "8e8af33c-a541-5d8c-89a8-36a308cc60ed")
+	)
+	(no_connect
+		(at 62.23 69.85)
+		(uuid "8ecc4a17-d7e4-5f7b-a04f-52bf51e8ab80")
+	)
+	(no_connect
+		(at 62.23 88.9)
+		(uuid "9156865b-5ae1-5555-b2c8-6d03cfb82f4e")
+	)
+	(no_connect
+		(at 237.49 142.24)
+		(uuid "9291aa56-786f-410c-b0b5-175326541119")
+	)
+	(no_connect
+		(at 311.15 203.2)
+		(uuid "95fd67f1-7067-5603-95bc-20342ec18b12")
+	)
+	(no_connect
+		(at 237.49 157.48)
+		(uuid "975445f9-38f8-4c95-8b17-9a68094be876")
+	)
+	(no_connect
+		(at 135.89 85.09)
+		(uuid "984cd054-da5d-5043-a4a5-ded4645c5f0c")
+	)
+	(no_connect
+		(at 135.89 92.71)
+		(uuid "98bb50cf-bfb5-50ce-a3d9-4ffd6378679d")
+	)
+	(no_connect
+		(at 311.15 168.91)
+		(uuid "9c0fc6f5-289c-54c4-8e8f-e5b584ef7335")
+	)
+	(no_connect
+		(at 62.23 130.81)
+		(uuid "9f1ec6be-0d0e-55dd-841a-ae326ca5b50a")
+	)
+	(no_connect
+		(at 237.49 180.34)
+		(uuid "a2cb9b02-1170-5c12-8b1b-82ee96994980")
+	)
+	(no_connect
+		(at 62.23 92.71)
+		(uuid "a32c01d3-2208-5199-8f93-62bdb52b24d9")
+	)
+	(no_connect
+		(at 237.49 138.43)
+		(uuid "a3c3824e-d4b1-4543-841b-3a8f4caf22a5")
+	)
+	(no_connect
+		(at 62.23 210.82)
+		(uuid "aca8b8d4-915d-5167-81f5-f262cc904a83")
+	)
+	(no_connect
+		(at 237.49 187.96)
+		(uuid "b2e90442-b340-5f29-ac76-542a14e19b4e")
+	)
+	(no_connect
+		(at 237.49 134.62)
+		(uuid "b31662dc-613f-4d29-b73f-c1752c6901bb")
+	)
+	(no_connect
+		(at 311.15 191.77)
+		(uuid "b47d0431-466d-5397-a084-333c3c852040")
+	)
+	(no_connect
+		(at 135.89 119.38)
+		(uuid "b535e85a-8ed2-565a-8233-66541f2225e8")
+	)
+	(no_connect
+		(at 311.15 115.57)
+		(uuid "b76f0b56-53fc-5a6a-a2fa-81ef47a07600")
+	)
+	(no_connect
+		(at 237.49 111.76)
+		(uuid "bb358764-2c1e-526f-b116-72b9dfb69ff4")
+	)
+	(no_connect
+		(at 62.23 107.95)
+		(uuid "bc319a4f-0281-597f-836b-a93865152c87")
+	)
+	(no_connect
+		(at 135.89 149.86)
+		(uuid "c22abe60-b638-525d-a3d1-c29e03747385")
+	)
+	(no_connect
+		(at 62.23 214.63)
+		(uuid "c31ce35c-2483-547a-b99a-464bb83d81df")
+	)
+	(no_connect
+		(at 237.49 207.01)
+		(uuid "c473fb4f-6e3a-5ffc-82ec-9f6e06f01172")
+	)
+	(no_connect
+		(at 237.49 229.87)
+		(uuid "c67ddfd7-9da0-58b5-9980-ba5545b81ccd")
+	)
+	(no_connect
+		(at 62.23 195.58)
+		(uuid "c6b3425e-9a85-5844-980f-846d7ee6f29e")
+	)
+	(no_connect
+		(at 62.23 142.24)
+		(uuid "c725e26d-f812-5f42-bb4e-0a397d6264a2")
+	)
+	(no_connect
+		(at 135.89 88.9)
+		(uuid "c93ff274-b92d-539e-bf9a-d8cb48e781d9")
+	)
+	(no_connect
+		(at 135.89 77.47)
+		(uuid "ca4139e5-d208-5eeb-b08c-3047d749ab10")
+	)
+	(no_connect
+		(at 62.23 199.39)
+		(uuid "cae92e75-c5a3-5ead-9a87-112a9e01855c")
+	)
+	(no_connect
+		(at 62.23 134.62)
+		(uuid "cb062ee9-d939-5205-a7a9-34cf9fa487df")
+	)
+	(no_connect
+		(at 62.23 203.2)
+		(uuid "cb144772-0147-5d2e-b078-7c858773259f")
+	)
+	(no_connect
+		(at 311.15 107.95)
+		(uuid "cdf5cdb9-466a-5b99-a1da-b46f54a612c3")
+	)
+	(no_connect
+		(at 62.23 46.99)
+		(uuid "ce706d57-18ca-5c52-904d-fb2e3c1a3c8e")
+	)
+	(no_connect
+		(at 135.89 50.8)
+		(uuid "cf70a42e-0a9e-41a6-9786-94ef67ccc3ae")
+	)
+	(no_connect
+		(at 135.89 134.62)
+		(uuid "d0e1e2f8-e221-5658-921f-037b6843d936")
+	)
+	(no_connect
+		(at 135.89 168.91)
+		(uuid "d103708d-b96f-5f6d-827e-51111322b0af")
+	)
+	(no_connect
+		(at 311.15 195.58)
+		(uuid "d6c17609-ab8e-54fc-9042-84437ea3057f")
+	)
+	(no_connect
+		(at 135.89 184.15)
+		(uuid "d8b4c281-5371-5822-ae09-446d29faed3b")
+	)
+	(no_connect
+		(at 237.49 130.81)
+		(uuid "d995fecd-8261-4239-9ab6-7dfa02724c3c")
+	)
+	(no_connect
+		(at 237.49 218.44)
+		(uuid "db4a3a27-7fa0-5822-8521-f28195b4586e")
+	)
+	(no_connect
+		(at 62.23 77.47)
+		(uuid "dfbf6010-9e84-5f61-ada4-bd0608871417")
+	)
+	(no_connect
+		(at 311.15 111.76)
+		(uuid "e140eff7-1d8e-5e07-9e70-c56e2e103f63")
+	)
+	(no_connect
+		(at 311.15 77.47)
+		(uuid "e19afaf2-33a3-5812-8a05-d25184b3bf10")
+	)
+	(no_connect
+		(at 311.15 165.1)
+		(uuid "e67911af-11b9-5c2e-8b68-2baa3d7211c0")
+	)
+	(no_connect
+		(at 135.89 123.19)
+		(uuid "e80f97be-ca3e-557a-adfd-83823e8b3f62")
+	)
+	(no_connect
+		(at 237.49 146.05)
+		(uuid "e9ad69e6-2846-4944-84db-5dd0d6b43419")
+	)
+	(no_connect
+		(at 311.15 233.68)
+		(uuid "ecca5542-efa7-5eed-9482-57b6468b4c9d")
+	)
+	(no_connect
+		(at 135.89 130.81)
+		(uuid "ed5d4756-dd64-5647-926c-d1a8a218586b")
+	)
+	(no_connect
+		(at 62.23 115.57)
+		(uuid "f834e31b-b3e8-5183-a7c8-26aed0778a01")
+	)
+	(no_connect
+		(at 62.23 104.14)
+		(uuid "f8856bae-fa4b-50d8-a8be-f1706c11eeb8")
+	)
+	(no_connect
+		(at 311.15 229.87)
+		(uuid "fa9c7a2a-39db-5e6f-b4c2-ed826149a292")
+	)
+	(no_connect
+		(at 62.23 146.05)
+		(uuid "fadbb863-8ee5-5f1c-a298-1f465aeecfd1")
+	)
+	(no_connect
+		(at 135.89 81.28)
+		(uuid "fbf1cde2-3ce2-45c0-a62c-2d96775a5680")
+	)
+	(no_connect
+		(at 135.89 176.53)
+		(uuid "fc26020a-9630-560e-be09-234b0949cf56")
+	)
+	(no_connect
+		(at 62.23 218.44)
+		(uuid "fff69ec4-deaa-5f7a-bc32-1cd6667d2817")
+	)
+	(wire
+		(pts
+			(xy 311.15 146.05) (xy 317.5 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0605b067-b250-5d46-9432-7791c8b0f268")
+	)
+	(wire
+		(pts
+			(xy 311.15 66.04) (xy 317.5 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "069cf844-ce18-554b-941e-97ab7eca4278")
+	)
+	(wire
+		(pts
+			(xy 237.49 165.1) (xy 231.14 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11ac221d-7368-5ce2-a7b4-664779bd42a1")
+	)
+	(wire
+		(pts
+			(xy 317.5 100.33) (xy 311.15 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ae03533-d2da-4e4d-b137-cd85ad32987a")
+	)
+	(wire
+		(pts
+			(xy 311.15 46.99) (xy 317.5 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cb46740-9354-5ce5-9ed8-779b3a7a88b6")
+	)
+	(wire
+		(pts
+			(xy 62.23 81.28) (xy 55.88 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ce0341b-6290-4378-9b65-a4c56769464a")
+	)
+	(wire
+		(pts
+			(xy 135.89 127) (xy 142.24 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1da38a27-1271-57ef-af16-8b4dbb2d746f")
+	)
+	(wire
+		(pts
+			(xy 62.23 62.23) (xy 55.88 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "224426e4-1e59-5666-997f-7ae34ec5c979")
+	)
+	(wire
+		(pts
+			(xy 62.23 96.52) (xy 55.88 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "262b4949-9542-5597-99a8-8c8c4f56f5f0")
+	)
+	(wire
+		(pts
+			(xy 135.89 195.58) (xy 142.24 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a5e4a17-b75f-55da-96aa-1dd1d3a90edc")
+	)
+	(wire
+		(pts
+			(xy 237.49 66.04) (xy 231.14 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d4f4f28-b4fa-5406-ae6a-eb09a2659eeb")
+	)
+	(wire
+		(pts
+			(xy 62.23 172.72) (xy 55.88 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30105015-c241-57cb-a6be-bdb29b99a6e4")
+	)
+	(wire
+		(pts
+			(xy 135.89 96.52) (xy 142.24 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31f05451-087f-5d3d-a3ad-1f214f31fe20")
+	)
+	(wire
+		(pts
+			(xy 135.89 100.33) (xy 142.24 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "343a16d4-893c-5efa-920b-e03cc49e0764")
+	)
+	(wire
+		(pts
+			(xy 237.49 81.28) (xy 231.14 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36eb6e58-27a0-5761-bc37-ad39a24fcad5")
+	)
+	(wire
+		(pts
+			(xy 135.89 233.68) (xy 142.24 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3992ce68-c624-5934-9691-956dd39000fa")
+	)
+	(wire
+		(pts
+			(xy 135.89 69.85) (xy 142.24 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43bdbc92-a623-5976-a47e-26f590d61ae0")
+	)
+	(wire
+		(pts
+			(xy 237.49 88.9) (xy 231.14 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45ef58a3-8dde-57a1-9f1b-ea4b46d7ffcb")
+	)
+	(wire
+		(pts
+			(xy 311.15 134.62) (xy 317.5 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "479159bc-8e97-5842-9610-f91836aec9a5")
+	)
+	(wire
+		(pts
+			(xy 135.89 199.39) (xy 142.24 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b88a959-10e5-5093-b454-fca36fac5aea")
+	)
+	(wire
+		(pts
+			(xy 62.23 58.42) (xy 55.88 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4be44093-804f-5129-998f-5bedd18cba8c")
+	)
+	(wire
+		(pts
+			(xy 237.49 54.61) (xy 231.14 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d099293-bb38-5219-9bb2-9a90056a5f49")
+	)
+	(wire
+		(pts
+			(xy 237.49 69.85) (xy 231.14 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e8067a0-672d-5f46-834e-d5198f7fafa9")
+	)
+	(wire
+		(pts
+			(xy 135.89 146.05) (xy 142.24 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fb8f0dc-47b4-5695-9072-b0714e3fe37e")
+	)
+	(wire
+		(pts
+			(xy 135.89 73.66) (xy 142.24 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54516df4-9fb4-5043-8d3e-03296b79ebf2")
+	)
+	(wire
+		(pts
+			(xy 237.49 153.67) (xy 231.14 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5698b8e1-6865-53df-8384-be9254e7c20f")
+	)
+	(wire
+		(pts
+			(xy 62.23 50.8) (xy 55.88 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fe3c671-3054-5fb2-9485-1229be2ac606")
+	)
+	(wire
+		(pts
+			(xy 311.15 58.42) (xy 317.5 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "605221e8-3883-5593-ada4-19b17495cb26")
+	)
+	(wire
+		(pts
+			(xy 237.49 46.99) (xy 231.14 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66eaad60-2220-58e2-a454-bf534286adf0")
+	)
+	(wire
+		(pts
+			(xy 135.89 229.87) (xy 142.24 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a18b44f-1cfb-58a4-b25f-a75fe3ab194c")
+	)
+	(wire
+		(pts
+			(xy 311.15 104.14) (xy 317.5 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d30c93b-f603-53cf-8faf-aa91bc1c69bd")
+	)
+	(wire
+		(pts
+			(xy 62.23 149.86) (xy 55.88 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dbf6058-b22b-5e07-b317-ec13c6b76648")
+	)
+	(wire
+		(pts
+			(xy 62.23 54.61) (xy 55.88 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f8a0972-f639-57bd-9a15-f13d4f606c26")
+	)
+	(wire
+		(pts
+			(xy 135.89 218.44) (xy 142.24 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "706ded75-f95e-5f3c-865c-9fdb2d73b8c1")
+	)
+	(wire
+		(pts
+			(xy 135.89 203.2) (xy 142.24 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "727b464a-c31b-512d-a000-9390e1fd8527")
+	)
+	(wire
+		(pts
+			(xy 62.23 184.15) (xy 55.88 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7330d13c-d8ff-55f4-975e-bfcadd37ff19")
+	)
+	(wire
+		(pts
+			(xy 135.89 46.99) (xy 142.24 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73ddc305-da1d-588b-8a67-29d042c69be4")
+	)
+	(wire
+		(pts
+			(xy 317.5 88.9) (xy 311.15 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79f0e1fb-d20c-48e0-9dfa-99c080e34380")
+	)
+	(wire
+		(pts
+			(xy 311.15 73.66) (xy 317.5 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a74b00a-a5f2-5e11-8beb-0da884c65451")
+	)
+	(wire
+		(pts
+			(xy 311.15 85.09) (xy 317.5 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e6c2303-e268-5e7a-95fc-93143843a216")
+	)
+	(wire
+		(pts
+			(xy 135.89 214.63) (xy 142.24 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f2960c2-5715-547a-943e-00e5b3b746a6")
+	)
+	(wire
+		(pts
+			(xy 62.23 161.29) (xy 55.88 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8231556d-fd60-5a69-b697-4a3678464465")
+	)
+	(wire
+		(pts
+			(xy 135.89 226.06) (xy 142.24 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b06df28-a52a-5e74-a9a3-72bf6c3fc154")
+	)
+	(wire
+		(pts
+			(xy 62.23 191.77) (xy 55.88 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c92ef58-c0b4-52a7-b4b9-56ff02dea09b")
+	)
+	(wire
+		(pts
+			(xy 62.23 187.96) (xy 55.88 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "959333f3-9252-5ff7-b741-2a9b8b6821af")
+	)
+	(wire
+		(pts
+			(xy 62.23 168.91) (xy 55.88 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95e07151-7570-5401-aa11-6cfe1aa08033")
+	)
+	(wire
+		(pts
+			(xy 237.49 62.23) (xy 231.14 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97362673-3330-524e-91c8-1de31a9708bf")
+	)
+	(wire
+		(pts
+			(xy 311.15 81.28) (xy 317.5 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98abf7fc-8299-5637-b380-dd490dc33ec7")
+	)
+	(wire
+		(pts
+			(xy 135.89 222.25) (xy 142.24 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a095d36-95fe-5589-bf19-b36e386ffec9")
+	)
+	(wire
+		(pts
+			(xy 237.49 100.33) (xy 231.14 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f55c2cd-e034-5c00-85c4-02db3dab18f7")
+	)
+	(wire
+		(pts
+			(xy 317.5 96.52) (xy 311.15 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f9a9745-15d7-44d6-810c-11808c25a607")
+	)
+	(wire
+		(pts
+			(xy 237.49 50.8) (xy 231.14 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a09fa976-e4c6-57c4-bc93-52334f1a8447")
+	)
+	(wire
+		(pts
+			(xy 135.89 187.96) (xy 142.24 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5a14700-8612-53b1-91bc-03c28a6bbcbb")
+	)
+	(wire
+		(pts
+			(xy 311.15 54.61) (xy 317.5 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5fd3e97-7cfd-56ef-aea0-d885927cc653")
+	)
+	(wire
+		(pts
+			(xy 311.15 50.8) (xy 317.5 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6922e60-023f-50bd-997d-6883228b21ff")
+	)
+	(wire
+		(pts
+			(xy 135.89 107.95) (xy 142.24 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a769d5a6-5863-569b-ae48-0acbde706bdb")
+	)
+	(wire
+		(pts
+			(xy 317.5 92.71) (xy 311.15 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac00e77e-b5b7-479c-b830-6d6d5798254f")
+	)
+	(wire
+		(pts
+			(xy 237.49 96.52) (xy 231.14 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b10e713f-8b66-5690-b2e5-c3baece47d37")
+	)
+	(wire
+		(pts
+			(xy 62.23 180.34) (xy 55.88 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6af280a-6681-5e08-a263-560b641c8d8f")
+	)
+	(wire
+		(pts
+			(xy 237.49 77.47) (xy 231.14 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8435bec-3a19-5fa0-8777-b2685b842e68")
+	)
+	(wire
+		(pts
+			(xy 237.49 127) (xy 231.14 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8618f1e-8e83-5b26-97ac-64de11a086ed")
+	)
+	(wire
+		(pts
+			(xy 311.15 149.86) (xy 317.5 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba25369e-b74d-546f-ba46-9726cbb84d92")
+	)
+	(wire
+		(pts
+			(xy 62.23 233.68) (xy 55.88 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc03320a-542e-570b-b506-f38f095bf556")
+	)
+	(wire
+		(pts
+			(xy 311.15 130.81) (xy 317.5 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc0cfa67-bb72-5e30-9743-83f23f6aa5ae")
+	)
+	(wire
+		(pts
+			(xy 311.15 142.24) (xy 317.5 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf85ea13-9a3d-538c-862b-74a3c0d80696")
+	)
+	(wire
+		(pts
+			(xy 311.15 138.43) (xy 317.5 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c042df55-ff8b-5150-b47e-0022d380a7f9")
+	)
+	(wire
+		(pts
+			(xy 237.49 92.71) (xy 231.14 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3999f4c-b989-50d9-86c0-19da5e118a8a")
+	)
+	(wire
+		(pts
+			(xy 237.49 176.53) (xy 231.14 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8675ccb-3999-5abc-a800-ec366f8fb9dc")
+	)
+	(wire
+		(pts
+			(xy 237.49 172.72) (xy 231.14 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb5874ed-ad6a-50aa-bf94-a46934cc39e6")
+	)
+	(wire
+		(pts
+			(xy 237.49 73.66) (xy 231.14 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd1e4aed-8b5f-59be-82b3-28122ad82777")
+	)
+	(wire
+		(pts
+			(xy 237.49 58.42) (xy 231.14 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d33044c6-a897-502b-8296-bd13a366acd5")
+	)
+	(wire
+		(pts
+			(xy 62.23 176.53) (xy 55.88 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5e98f96-b235-544a-9521-6eaadda1712e")
+	)
+	(wire
+		(pts
+			(xy 311.15 172.72) (xy 317.5 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6e8817e-b15f-5b19-9458-516447c6c178")
+	)
+	(wire
+		(pts
+			(xy 135.89 191.77) (xy 142.24 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d893ffda-4744-5d10-b0da-aa65a8d7172c")
+	)
+	(wire
+		(pts
+			(xy 135.89 104.14) (xy 142.24 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9f76760-e8c0-5f32-8e4b-18ba3b9bafe9")
+	)
+	(wire
+		(pts
+			(xy 62.23 153.67) (xy 55.88 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db30341d-be7e-533a-a365-a4916c28c75a")
+	)
+	(wire
+		(pts
+			(xy 135.89 138.43) (xy 142.24 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd5aa110-2c4b-54e5-8a81-3dfad8901886")
+	)
+	(wire
+		(pts
+			(xy 135.89 142.24) (xy 142.24 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb6a4df5-1cd0-5a82-8464-c37134ecf909")
+	)
+	(wire
+		(pts
+			(xy 62.23 123.19) (xy 55.88 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee8fce9c-a887-5222-ad00-ab113aaf8cf5")
+	)
+	(wire
+		(pts
+			(xy 311.15 69.85) (xy 317.5 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef5787f7-eac1-5c11-87ed-f0a320753f60")
+	)
+	(wire
+		(pts
+			(xy 311.15 157.48) (xy 317.5 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6481b7d-a04c-5fad-9aa1-02ecf118b148")
+	)
+	(wire
+		(pts
+			(xy 62.23 165.1) (xy 55.88 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fae63ec4-d19a-5e1d-8e7d-95e22990f6f7")
+	)
+	(wire
+		(pts
+			(xy 62.23 157.48) (xy 55.88 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fca3c59f-943e-58fc-9c0f-fa6fb0f36c9a")
+	)
+	(wire
+		(pts
+			(xy 311.15 62.23) (xy 317.5 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd085507-9589-54f4-872c-b19c35cda672")
+	)
+	(global_label "VDC_EXT"
+		(shape input)
+		(at 231.14 88.9 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "004ce69f-57a0-5b76-828b-9d59c2ac5dc3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_SPI0_CSN"
+		(shape output)
+		(at 142.24 96.52 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "007b76fb-fdca-5437-b16c-fcabb2dafb38")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 231.14 153.67 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "01f14c28-0272-5cba-ad4e-4f3977e7b512")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "I2C6_SDA"
+		(shape bidirectional)
+		(at 317.5 138.43 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "090c8d49-062f-5f46-bbe3-4d48f5451465")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI1_CSI_D1_P"
+		(shape input)
+		(at 142.24 222.25 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "0b7cadb1-64a9-582a-b74c-71c5c7000da3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI1_CSI_D2_N"
+		(shape input)
+		(at 142.24 195.58 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "0e0e05e4-5d9d-5c4a-8fbf-305b2c395a39")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI1_CSI_D3_P"
+		(shape input)
+		(at 142.24 199.39 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "136ca247-7382-5527-9f14-34c6849c5355")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI0_CSI_D2_N"
+		(shape input)
+		(at 55.88 180.34 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "13766c12-a08a-51dd-8c47-3847a8e061f6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "I2C8_SDA"
+		(shape bidirectional)
+		(at 317.5 142.24 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "152ae805-b109-5c39-9877-d65e8f1f47c2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VCC_5V0"
+		(shape input)
+		(at 231.14 58.42 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "19d05b5f-9ecf-51d8-b094-7567981ac1a3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI0_CSI_D0_P"
+		(shape input)
+		(at 55.88 153.67 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "1e0156c0-e8ad-552b-a4a7-f30eec5f1215")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VCC_5V0"
+		(shape input)
+		(at 231.14 62.23 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "1e22596c-cc8a-57d1-8726-6a1f38897320")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI0_CSI_D0_N"
+		(shape input)
+		(at 55.88 157.48 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "277f15d3-5a19-5bb5-91f1-873c3a1c8b6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_I2C_REQ"
+		(shape output)
+		(at 55.88 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2fe151c1-7de5-438c-a93d-40d55920f667")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 55.88 149.86 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "37429306-7482-52a2-8305-ce8322cc292c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VCC_5V0"
+		(shape input)
+		(at 317.5 54.61 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "38b2da26-588b-51ee-bef9-5b31e5b4aa44")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI0_CSI_CLK_P"
+		(shape input)
+		(at 55.88 168.91 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "3bb1f27e-a904-5693-ac23-c81bd797be1c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "UART0_TX_DEBUG"
+		(shape output)
+		(at 55.88 54.61 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "3bd61c6e-d360-531a-bcc9-1a6156feae0d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_SPI0_SCLK"
+		(shape output)
+		(at 142.24 104.14 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "3c04fb02-9d7c-5595-97b0-d2a5ced425aa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 231.14 127 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "3d8dc97d-d6db-5bed-b5ac-cc8b52275c23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI0_CSI_CLK_N"
+		(shape input)
+		(at 55.88 172.72 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "3f460ecd-6e7c-50e4-80ac-c158a9c1140a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB2_OTG0_DM"
+		(shape bidirectional)
+		(at 142.24 142.24 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "3f7dcbc0-a0db-53e8-a36b-f09aba8eafce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 231.14 73.66 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "413656cb-0929-569b-91cc-09876bf592b8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 231.14 69.85 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "44ef6087-5a49-50dc-876c-5d9a8bd43297")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VCC_5V0"
+		(shape input)
+		(at 317.5 46.99 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "46da5bc2-eafc-50c7-a459-856713a60f49")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 55.88 191.77 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "54845bcd-af81-5d6c-ba78-5cb26da734ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RESET_L"
+		(shape input)
+		(at 231.14 100.33 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "57e6995a-6796-59ee-9bc3-2e62daaa078e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI0_CSI_D3_N"
+		(shape input)
+		(at 55.88 187.96 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "5aca412a-c1c7-567c-99f3-8b0785e59080")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM0_MCLK_3V3"
+		(shape output)
+		(at 231.14 172.72 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "5adbea5b-4b3a-57c7-b57d-02cdee0816c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "ADC_BOOT"
+		(shape input)
+		(at 55.88 58.42 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "5b510c86-54b9-5141-b4cc-ed8f95a3d16a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 317.5 85.09 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "5e0f5f6a-850c-5592-bf04-2c5594cabf19")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI0_CSI_D1_P"
+		(shape input)
+		(at 55.88 161.29 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "5e2939cf-5c1a-5eb2-96c8-c5a04df543b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SOM_3V3_S3"
+		(shape output)
+		(at 231.14 92.71 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "6195a088-b035-58b0-9945-42ecf4fc4641")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 142.24 127 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "6532996e-e0f7-50fe-8f41-12261830d17b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 231.14 77.47 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "681875a6-fafc-5ed3-b07c-3efb26c91466")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 317.5 172.72 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "69436835-49d2-5078-bcbd-1c719419c5ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI0_CSI_D2_P"
+		(shape input)
+		(at 55.88 176.53 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "7393d4aa-9f49-5243-91ab-4fc4b49ef545")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 55.88 96.52 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "78b51d5d-f9c6-5f36-bb7c-085c8e64f512")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM1_MCLK_3V3"
+		(shape output)
+		(at 231.14 165.1 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "7a3a2494-73d0-5440-8750-db21c95a8e0d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI1_CSI_D2_P"
+		(shape input)
+		(at 142.24 191.77 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "7c0f0778-785b-5fcc-8945-e9792e36a9a2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "UART8_TX"
+		(shape output)
+		(at 317.5 149.86 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "7d58bbfe-5a8b-518d-bf53-3babc4ca8024")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 317.5 69.85 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "8169a38c-ef16-50b7-a7f1-08ab075fefd6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 317.5 62.23 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "81d9c523-ca09-566b-af19-b6525a1d9ffb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 317.5 104.14 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "82622662-366c-5cd7-a9e3-c9555c701995")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VCC_5V0"
+		(shape input)
+		(at 317.5 58.42 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "8636ec56-aceb-5016-b070-d812e58d9afa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_VBUSDET"
+		(shape input)
+		(at 142.24 73.66 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "8cf43c79-87a9-568c-9b75-8affb1392378")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PWRON_L"
+		(shape input)
+		(at 231.14 81.28 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "8de59086-8882-5635-84ed-e9c8855f1a17")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MCU_EN"
+		(shape passive)
+		(at 317.5 92.71 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "8f17c438-f71c-4762-b118-c80584942655")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VCC_5V0"
+		(shape input)
+		(at 231.14 46.99 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "9021111e-5a72-5e0e-b65b-dd3f8a68d2db")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB2_OTG0_DP"
+		(shape bidirectional)
+		(at 142.24 138.43 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "904c3df4-5d3e-55ee-890e-e2a4463fc80c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI1_CSI_D0_P"
+		(shape input)
+		(at 142.24 229.87 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "90d7c8fe-d173-593c-a6cf-64609c7abab5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "UART0_RX_DEBUG"
+		(shape input)
+		(at 55.88 50.8 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "92e6cd83-a6d5-5392-850b-820716413cb6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "I2C8_SCL"
+		(shape bidirectional)
+		(at 317.5 146.05 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "95818909-57f6-59f0-a5bd-f4be713509c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI1_CSI_D1_N"
+		(shape input)
+		(at 142.24 226.06 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "97347d0c-f13e-5fef-86ec-87f2823bbe5e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SOM_3V3_S3"
+		(shape bidirectional)
+		(at 231.14 96.52 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "99928694-2965-5c4e-9d77-efcad3bc5c06")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM1_GPIO_N"
+		(shape output)
+		(at 317.5 96.52 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "9dde1df6-fb42-4390-b3f9-f3caf35dae61")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VCC_5V0"
+		(shape input)
+		(at 231.14 50.8 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "a3623931-1793-52e6-ada0-5a86710fd962")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM_DVDD_EN"
+		(shape output)
+		(at 317.5 88.9 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "a433b4b7-8a07-4d0a-900b-c59d9408ab34")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI0_CSI_D1_N"
+		(shape input)
+		(at 55.88 165.1 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "a56a2332-6486-57cc-910b-7aac627f85f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 231.14 176.53 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "a575a029-6d27-5ca1-bf2b-ad016984164d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI1_CSI_D0_N"
+		(shape input)
+		(at 142.24 233.68 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "a81466de-4ecf-590d-9a44-ba9e6f221ff7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VCC_5V0"
+		(shape input)
+		(at 231.14 54.61 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "ad0eeeeb-6a9a-5f35-a140-1eaf34528dfd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 317.5 130.81 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "aea414ba-a29c-50a4-935c-04f99268b829")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 317.5 66.04 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "b728e095-9764-50ed-bd1f-b95b0ef1ba1b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 142.24 146.05 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "b7b6912a-1134-5634-a9cb-09bffb4a6d6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI1_CSI_CLK_N"
+		(shape input)
+		(at 142.24 218.44 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "bc77055d-6fa5-538d-8043-cdf33c16ebbf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_SPI0_MISO"
+		(shape input)
+		(at 142.24 107.95 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "bd4b58a9-fecf-522c-b347-57c989f587c2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CAM0_GPIO_N"
+		(shape output)
+		(at 317.5 100.33 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "bf8256a2-7384-40a2-957e-5b58a3144e53")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 142.24 46.99 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "c0028681-87c8-5015-a4dc-eadd9ceda95c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SOM_1V8_S3"
+		(shape output)
+		(at 317.5 81.28 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "c443f01a-3ab3-52e1-a9a0-e6ab42fe0fdb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VCC_5V0"
+		(shape input)
+		(at 317.5 50.8 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "c4a968a1-e14b-5095-aede-6c8d05f2f5cf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "UART8_RX"
+		(shape input)
+		(at 317.5 157.48 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "cb480b0d-08fa-57b9-9a9c-cd8b18cdf38c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "I2C6_SCL"
+		(shape bidirectional)
+		(at 317.5 134.62 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "d230ca90-a8e5-5b3a-956e-ab19aed9d892")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI1_CSI_D3_N"
+		(shape input)
+		(at 142.24 203.2 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "d2b23196-11e1-5a01-9174-2c81f557be8e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 55.88 233.68 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "d44b60cf-a49c-5aab-8988-ee8d35e42b64")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 55.88 123.19 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "d46dd483-e8f0-5eb2-9aa4-ae8f31ed14c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 317.5 73.66 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "d62e46f6-e02a-5a84-88df-a762cac63cda")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 317.5 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 231.14 66.04 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "e11e4467-d2bd-5c3c-ae67-ad6ab47add1e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 142.24 187.96 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "e173d150-f0dd-53a0-908f-d1a59b2513ab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI1_CSI_CLK_P"
+		(shape input)
+		(at 142.24 214.63 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "ef3c6f2d-2a52-5924-8867-6c614646e661")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MIPI0_CSI_D3_P"
+		(shape input)
+		(at 55.88 184.15 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "f391d4dd-7c46-5a77-b08a-044e6d078005")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "ADC_RECOVERY"
+		(shape input)
+		(at 55.88 62.23 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "f76c6486-017f-5605-a2b9-aa2a39aa43d9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_SPI0_MOSI"
+		(shape output)
+		(at 142.24 100.33 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "fdd0de6c-2e56-5441-be51-9b1b0536caaf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MCU_PPS"
+		(shape input)
+		(at 142.24 69.85 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "ff9a12a1-6209-57f3-b229-41b4d79c873f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.24 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CoreQ38:ICORE-3576Q38_J2")
+		(at 274.32 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ea44460-5fe8-55a0-9306-6cbaf2cef215")
+		(property "Reference" "J6"
+			(at 274.32 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ICORE-3576Q38_J2"
+			(at 274.32 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Hirose_DF40_100P:Hirose_DF40C-100DS-0.4V_2x50_P0.4mm"
+			(at 274.32 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/../ICORE-3576Q38_ICORE-3576JQ38_ICORE-3576MQ38_Specification_CN.pdf"
+			(at 274.32 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Carrier connector mating with Firefly Q38 SOM J2. Pin numbers in specification V1.1, 2026-09-22."
+			(at 274.32 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Confirm carrier-side mating MPN and land pattern against Firefly BOM."
+			(at 274.32 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f79c7e58-1f9c-5c8b-a34c-a79983e838ae")
+		)
+		(pin "2"
+			(uuid "8fe9c46f-f136-5373-84c3-c00c848262c4")
+		)
+		(pin "3"
+			(uuid "a34ddf5d-5080-5e90-8f11-fc58bcf59496")
+		)
+		(pin "4"
+			(uuid "894b92bf-bb2c-52f8-be5b-aa17de645b81")
+		)
+		(pin "5"
+			(uuid "16bdfb79-2a9a-5f32-890c-742795b63159")
+		)
+		(pin "6"
+			(uuid "ce8ecb8b-772c-5b9c-bb70-2b2e6dc179e2")
+		)
+		(pin "7"
+			(uuid "b4c6bd9b-1831-5ed9-8d37-bc7ddf349f82")
+		)
+		(pin "8"
+			(uuid "fd0105df-19ea-5ef3-b634-7914c54b3312")
+		)
+		(pin "9"
+			(uuid "bc655b05-862a-5ad8-8170-f9995712a6f9")
+		)
+		(pin "10"
+			(uuid "62d7424c-6cc4-5f9e-a4ac-f4650b8f8fee")
+		)
+		(pin "11"
+			(uuid "8f24d1b8-9a4f-5268-9f49-58fa0d147c55")
+		)
+		(pin "12"
+			(uuid "6beb41c6-d6df-5b94-afc1-5ed02216f621")
+		)
+		(pin "13"
+			(uuid "70c107be-b9f5-52fe-9e1d-74ea453b0502")
+		)
+		(pin "14"
+			(uuid "ecaf9d31-d1bb-56aa-bd45-075f8253d15d")
+		)
+		(pin "15"
+			(uuid "3000e1ff-0438-50d3-ba8c-e9720bead750")
+		)
+		(pin "16"
+			(uuid "904c63c3-ceae-5d22-8afd-e4714c9598de")
+		)
+		(pin "17"
+			(uuid "9c022fbe-d41e-5930-bb24-47d7dcf627ca")
+		)
+		(pin "18"
+			(uuid "c0eb9d10-9299-5504-9dcb-c02d760a0141")
+		)
+		(pin "19"
+			(uuid "9df97f7b-68a1-5484-85e3-2f88ef888115")
+		)
+		(pin "20"
+			(uuid "467f649a-6788-5389-8b54-a0257506adc9")
+		)
+		(pin "21"
+			(uuid "0d8a3a8e-3f8e-5786-9044-67fc34a6c427")
+		)
+		(pin "22"
+			(uuid "ecc4b9bb-e722-5740-ba5c-048a4f2978f4")
+		)
+		(pin "23"
+			(uuid "18c0c3dc-09e5-582b-b995-277eaad0a41a")
+		)
+		(pin "24"
+			(uuid "e89b5835-0753-5c96-b808-6f1f1d024f13")
+		)
+		(pin "25"
+			(uuid "b2e1884e-aacf-5d42-8c30-9e948f14594b")
+		)
+		(pin "26"
+			(uuid "706480a6-cbd6-5ab7-ae04-9e4f5687a657")
+		)
+		(pin "27"
+			(uuid "7a6aa4d3-3e31-5b84-af2e-d8f101817844")
+		)
+		(pin "28"
+			(uuid "1d65efce-b179-57cf-9edc-0339d6f24ad0")
+		)
+		(pin "29"
+			(uuid "b162e60e-f6ca-52b3-8ae4-42e7c8873d35")
+		)
+		(pin "30"
+			(uuid "a77c4dbf-35f8-545e-befb-a62aa9f6d5ce")
+		)
+		(pin "31"
+			(uuid "c1049d97-b071-5b18-aded-f938f690d593")
+		)
+		(pin "32"
+			(uuid "58f3fa00-18c5-55d6-a05f-33677e1a6f2e")
+		)
+		(pin "33"
+			(uuid "f8448ae2-9e51-59fe-9965-eefc765c48e2")
+		)
+		(pin "34"
+			(uuid "2b7cece6-d59d-5616-8d66-d314c3f02256")
+		)
+		(pin "35"
+			(uuid "d4902165-e914-5d42-b7be-08b567ba90da")
+		)
+		(pin "36"
+			(uuid "5606d9a7-0ca1-5891-8508-4fddf7eaeb46")
+		)
+		(pin "37"
+			(uuid "cfd64498-cd5b-52d2-a2b2-dcce53919b46")
+		)
+		(pin "38"
+			(uuid "772e9537-83b7-52e4-9b21-7e46abd81184")
+		)
+		(pin "39"
+			(uuid "9da93adb-b1df-5cb0-90f6-a73d58eb7f40")
+		)
+		(pin "40"
+			(uuid "efcda32b-37e3-51b1-81eb-34192b0b4f06")
+		)
+		(pin "41"
+			(uuid "c06fb58c-8003-5faa-a428-4d49807a3c3c")
+		)
+		(pin "42"
+			(uuid "adb8aa3c-4709-5c14-8d15-2785459178d9")
+		)
+		(pin "43"
+			(uuid "659f9aff-0e10-5b38-bdd7-618e19fc1a4e")
+		)
+		(pin "44"
+			(uuid "47efb82e-ef1a-51fb-830f-8b037d86dd36")
+		)
+		(pin "45"
+			(uuid "74dc353a-c919-500a-84ab-2e1cbb230c43")
+		)
+		(pin "46"
+			(uuid "62bcb126-9e26-55dc-bb27-110a2236ba1c")
+		)
+		(pin "47"
+			(uuid "f10e0f0d-4640-51eb-8997-14c7bb3417ae")
+		)
+		(pin "48"
+			(uuid "cd039557-841b-588c-a2bb-d5eb269b6c7f")
+		)
+		(pin "49"
+			(uuid "d8a4498a-a126-5035-8db4-cf8f7e0d7cf3")
+		)
+		(pin "50"
+			(uuid "6b57a0f9-28d3-5e27-b190-74de57e5bd12")
+		)
+		(pin "51"
+			(uuid "85e06e53-de91-5246-9a16-4d3c9b636e0c")
+		)
+		(pin "52"
+			(uuid "257e1c98-50d0-5e01-a1ac-a472c6eced23")
+		)
+		(pin "53"
+			(uuid "529d5efb-661b-503c-b5f7-ca14bec9e004")
+		)
+		(pin "54"
+			(uuid "7336060d-8fd0-5c7b-99c8-64115f9e6a05")
+		)
+		(pin "55"
+			(uuid "765f902b-be82-59b0-bc85-79afa5efd11f")
+		)
+		(pin "56"
+			(uuid "2fd308f7-5028-5fba-b276-c0bc3ea5d74f")
+		)
+		(pin "57"
+			(uuid "57252f98-7228-55d3-9311-83931078d128")
+		)
+		(pin "58"
+			(uuid "8c09d087-9aaf-5f58-9443-f4888fe7ccd5")
+		)
+		(pin "59"
+			(uuid "ff656ddb-fa4a-5b8b-ab9f-83f448a67021")
+		)
+		(pin "60"
+			(uuid "1452e270-a643-5a53-8ece-01aa77125c90")
+		)
+		(pin "61"
+			(uuid "1d77594c-9218-561c-b7c1-2f19822851fe")
+		)
+		(pin "62"
+			(uuid "b82c5a6b-1443-576a-be53-94cae4fe36f0")
+		)
+		(pin "63"
+			(uuid "15ad0d05-7f3b-56bf-8cfe-8b2c8092ee4b")
+		)
+		(pin "64"
+			(uuid "d1e83050-244a-5bf8-929e-ac9093f51cd9")
+		)
+		(pin "65"
+			(uuid "2a8faadb-5461-5093-8cc1-eb5bc26dc3e3")
+		)
+		(pin "66"
+			(uuid "a152b7ac-1299-53cc-b348-107781df06d0")
+		)
+		(pin "67"
+			(uuid "906eed72-3601-5712-b9ae-93923930da3c")
+		)
+		(pin "68"
+			(uuid "a3f44444-4bc4-57e4-9d89-4409bd1a690b")
+		)
+		(pin "69"
+			(uuid "89249b4b-1c1f-5b7b-99d4-0e8cf3fece40")
+		)
+		(pin "70"
+			(uuid "9e3e028a-fcfd-590e-ad61-62a9af44a92a")
+		)
+		(pin "71"
+			(uuid "a71ada7b-17cb-5403-946d-57ba856ed706")
+		)
+		(pin "72"
+			(uuid "bcc4ecd8-e220-5cd2-837f-20fec1819440")
+		)
+		(pin "73"
+			(uuid "7aedcbc9-8cc0-56a3-8b39-d4163f545002")
+		)
+		(pin "74"
+			(uuid "071df38e-d652-53b0-bc42-8146ff41c6fc")
+		)
+		(pin "75"
+			(uuid "6a2f26ab-7925-5409-95ac-5ed0b4cde4fb")
+		)
+		(pin "76"
+			(uuid "f6d11abc-7247-5692-a298-f02a2e09d1fe")
+		)
+		(pin "77"
+			(uuid "605982e8-ff7d-575e-8f29-4b3409fac65c")
+		)
+		(pin "78"
+			(uuid "574c353b-4695-560e-9cd5-5bbe4e178ef4")
+		)
+		(pin "79"
+			(uuid "adc40851-d24c-58b9-bd13-d29cc4d4730f")
+		)
+		(pin "80"
+			(uuid "073e8964-24db-59da-9919-9b0edee95bcd")
+		)
+		(pin "81"
+			(uuid "36e6b2cc-739f-57af-8347-da947c2e03b0")
+		)
+		(pin "82"
+			(uuid "d0568517-9a89-53c7-a362-ede5f1c47ed7")
+		)
+		(pin "83"
+			(uuid "0370150e-690b-5825-888d-d621bc078fae")
+		)
+		(pin "84"
+			(uuid "da4b5343-c2d6-5c22-ad56-1d41fbada5c2")
+		)
+		(pin "85"
+			(uuid "a860740b-a94a-548f-8d4d-ee955ede2ad8")
+		)
+		(pin "86"
+			(uuid "417f0dfc-fc77-5b5f-ac92-459581ca558d")
+		)
+		(pin "87"
+			(uuid "422250f1-f784-55cd-ac9d-52ef3b2b9517")
+		)
+		(pin "88"
+			(uuid "b9386044-10ff-5e1b-8604-7d175c9dafd0")
+		)
+		(pin "89"
+			(uuid "90215fb6-8889-5cb9-b5bb-d6dec249e72b")
+		)
+		(pin "90"
+			(uuid "9b044222-0212-5baa-94fe-12541f7f4dfb")
+		)
+		(pin "91"
+			(uuid "a341f50c-dfc0-56a9-8b36-859a221e7721")
+		)
+		(pin "92"
+			(uuid "3d558e7c-6b79-5af6-9bd7-f970fabe8d4d")
+		)
+		(pin "93"
+			(uuid "c7a81471-7b89-5f90-83c4-ef2c7b6ecaa3")
+		)
+		(pin "94"
+			(uuid "f7ed7753-2a6a-54f1-bca7-fa8b6323b308")
+		)
+		(pin "95"
+			(uuid "f232f39f-0c28-55fc-865d-26e5de719b7c")
+		)
+		(pin "96"
+			(uuid "28606ff1-1637-5c0b-a769-6191f3909491")
+		)
+		(pin "97"
+			(uuid "26faf0b2-d394-524e-925b-26a4ea4f9e2b")
+		)
+		(pin "98"
+			(uuid "267b225d-46a4-560e-96a9-b793ff7c443e")
+		)
+		(pin "99"
+			(uuid "03f954f9-a4d9-52df-8bef-afee8df5cf41")
+		)
+		(pin "100"
+			(uuid "604c2a2c-5b11-5dbe-b88c-d473a6ff39c8")
+		)
+		(instances
+			(project "rk3576_extended"
+				(path "/edd50f90-b35f-481e-b36f-a8058508223e/19314436-b676-43b8-bb8f-74b1772b22a6"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CoreQ38:ICORE-3576Q38_J1")
+		(at 99.06 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb3cb47f-98e1-50cf-8a2f-f7978db93177")
+		(property "Reference" "J5"
+			(at 99.06 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ICORE-3576Q38_J1"
+			(at 99.06 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Hirose_DF40_100P:Hirose_DF40C-100DS-0.4V_2x50_P0.4mm"
+			(at 99.06 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/../ICORE-3576Q38_ICORE-3576JQ38_ICORE-3576MQ38_Specification_CN.pdf"
+			(at 99.06 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Carrier connector mating with Firefly Q38 SOM J1. Pin numbers in specification V1.1, 2026-09-22."
+			(at 99.06 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Confirm carrier-side mating MPN and land pattern against Firefly BOM."
+			(at 99.06 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c50e0980-86fc-5238-aa8c-77a642f040a1")
+		)
+		(pin "2"
+			(uuid "3f99ecec-e0b7-5288-9cbf-159d39686aec")
+		)
+		(pin "3"
+			(uuid "a06b988e-1569-5820-bf68-02c8bf7a4207")
+		)
+		(pin "4"
+			(uuid "73f89a6f-6cc3-5c4a-bd7c-5bb9c6626524")
+		)
+		(pin "5"
+			(uuid "b8224e85-d031-54d5-ad2b-be2473fca1a1")
+		)
+		(pin "6"
+			(uuid "5dae7589-6d28-5c9e-964a-17c468347c07")
+		)
+		(pin "7"
+			(uuid "ef2ce197-cc6e-520e-b67a-bccfb1ec9457")
+		)
+		(pin "8"
+			(uuid "44f34115-7135-56b8-9282-ee7fb568fc3f")
+		)
+		(pin "9"
+			(uuid "c5607b39-61aa-5db7-b1b3-3471f465d8d0")
+		)
+		(pin "10"
+			(uuid "9bf888e4-2de9-5654-9026-f16eaac06ca2")
+		)
+		(pin "11"
+			(uuid "c40748e5-82c3-581d-8981-eb0b970e5ab9")
+		)
+		(pin "12"
+			(uuid "6ce5f570-f225-55e6-ad19-13f3ca99cae6")
+		)
+		(pin "13"
+			(uuid "7d50effb-839f-5571-b3a4-e326b563fb0a")
+		)
+		(pin "14"
+			(uuid "3faeb296-6653-58cd-97b4-d03a373f3c38")
+		)
+		(pin "15"
+			(uuid "2dcd9079-7b18-5f6d-b509-27177c655ca5")
+		)
+		(pin "16"
+			(uuid "21d9e6e3-debf-5778-832b-dc49d83063f2")
+		)
+		(pin "17"
+			(uuid "bfab14f5-2530-569a-9d3f-ebe132796c94")
+		)
+		(pin "18"
+			(uuid "38861efa-bcf9-5014-bce8-8956fd0a1463")
+		)
+		(pin "19"
+			(uuid "a949e4bf-18f1-519c-8985-08cd4529b5ca")
+		)
+		(pin "20"
+			(uuid "19289480-6d9c-5f8a-ad3c-97d421966ada")
+		)
+		(pin "21"
+			(uuid "cb07c12f-7fd4-5b7d-a34a-ce49b2af9413")
+		)
+		(pin "22"
+			(uuid "6514d879-0478-5922-8940-6310d4d4061b")
+		)
+		(pin "23"
+			(uuid "642ccaff-8e93-50a6-b9a8-626aee80c645")
+		)
+		(pin "24"
+			(uuid "45b20191-197e-5435-b6f1-493c0d4f1062")
+		)
+		(pin "25"
+			(uuid "fe0b967f-08f8-5c91-b642-03d00b784a56")
+		)
+		(pin "26"
+			(uuid "81ff98df-3d60-5013-8d31-c27dbad743f4")
+		)
+		(pin "27"
+			(uuid "b3e26254-6268-591b-b00e-a900a6536abe")
+		)
+		(pin "28"
+			(uuid "ed60d247-9f87-5bcb-9718-4279a0f0f32b")
+		)
+		(pin "29"
+			(uuid "d7b35c1a-dca9-5cf0-8f71-07053d6894bc")
+		)
+		(pin "30"
+			(uuid "4a4065f6-5434-5317-9357-f9bfd00a084e")
+		)
+		(pin "31"
+			(uuid "f924f5ec-be8b-5ea1-9b4c-a54534a4e184")
+		)
+		(pin "32"
+			(uuid "4a781b21-9315-5c60-8958-7ea27c4a96ae")
+		)
+		(pin "33"
+			(uuid "1b405ab8-c39c-5e16-8b0b-3866c450e745")
+		)
+		(pin "34"
+			(uuid "f2a96209-44b7-5375-a2a8-5558f310737e")
+		)
+		(pin "35"
+			(uuid "dba118e3-9f9b-5c74-aa31-de34a6647f4b")
+		)
+		(pin "36"
+			(uuid "2e5f6ae2-d79e-5812-87aa-bd8504d61063")
+		)
+		(pin "37"
+			(uuid "88ae401b-65cb-5839-a31b-7efa019dbb23")
+		)
+		(pin "38"
+			(uuid "6ca37ea9-e34b-5d4c-adcc-92d6089ae0e1")
+		)
+		(pin "39"
+			(uuid "67b07c6b-e879-52eb-aeee-508bc8346e6e")
+		)
+		(pin "40"
+			(uuid "20357645-a998-585d-bf02-e634a5c210b5")
+		)
+		(pin "41"
+			(uuid "a37c954b-83b0-52c8-9b04-62ff9b399484")
+		)
+		(pin "42"
+			(uuid "ab63e1eb-9c5e-5fff-a9ce-4efc15b15f4e")
+		)
+		(pin "43"
+			(uuid "ba5bb02f-1bfe-5813-a8ce-e5fd44cca95b")
+		)
+		(pin "44"
+			(uuid "31ceaa91-a7a9-5023-8be1-a3a61445afde")
+		)
+		(pin "45"
+			(uuid "39bc25ce-7976-5a0e-a212-2b72f60e7667")
+		)
+		(pin "46"
+			(uuid "f6500b82-67bd-5346-944f-b9e046feb895")
+		)
+		(pin "47"
+			(uuid "97c0bc86-c9c1-567c-bb4b-af804923c647")
+		)
+		(pin "48"
+			(uuid "a3f9542a-3955-52c2-bf52-a0ba522f9648")
+		)
+		(pin "49"
+			(uuid "63df32a2-e8ae-5285-9045-dd3adf24e3e8")
+		)
+		(pin "50"
+			(uuid "29792f4d-65e7-5ee8-afd2-eb9a7e468175")
+		)
+		(pin "51"
+			(uuid "4b753aeb-3109-590e-9fcf-655e670789fc")
+		)
+		(pin "52"
+			(uuid "b5ee4638-9089-5801-a6c5-fbcd5ec4efda")
+		)
+		(pin "53"
+			(uuid "0998b546-c460-5a9c-9169-15b85b128a52")
+		)
+		(pin "54"
+			(uuid "110d64a3-eb7d-5961-be01-b4bbc745f2bf")
+		)
+		(pin "55"
+			(uuid "ec9e7ec1-85bb-5329-b23a-07f315dbfe0b")
+		)
+		(pin "56"
+			(uuid "51e04084-ecd5-5ac2-8655-df9d4c4c0145")
+		)
+		(pin "57"
+			(uuid "a2a074a4-10f3-5e40-8e30-7f47a49e6920")
+		)
+		(pin "58"
+			(uuid "541e04a8-1133-5ce3-9fbc-8bcbb8e4b863")
+		)
+		(pin "59"
+			(uuid "2af38b82-aa53-52df-923b-da511adda2a5")
+		)
+		(pin "60"
+			(uuid "b6cc72db-b12e-5c72-91b0-b50553979229")
+		)
+		(pin "61"
+			(uuid "dba97b77-a3ef-5025-8464-5ed7cb1fefd7")
+		)
+		(pin "62"
+			(uuid "2e5cf51f-bac0-5fda-8e77-b8df8015444d")
+		)
+		(pin "63"
+			(uuid "29e3537c-4d0b-51be-97e1-a9a91453fa5c")
+		)
+		(pin "64"
+			(uuid "a9156f2c-2d1a-5270-abf1-705d8293fe39")
+		)
+		(pin "65"
+			(uuid "7f341bd3-bb73-595a-a903-14640ee534f8")
+		)
+		(pin "66"
+			(uuid "0d30f39c-1d9d-5ad4-9835-d4209e47dfb4")
+		)
+		(pin "67"
+			(uuid "34b9c8a9-9771-50b4-8d37-ec225c972aea")
+		)
+		(pin "68"
+			(uuid "a2a49f73-8865-580c-b6fa-bb08977761a2")
+		)
+		(pin "69"
+			(uuid "e378c0d2-a8cd-5424-b12e-66f17b35a480")
+		)
+		(pin "70"
+			(uuid "85378fe0-131a-519a-9185-f4e40bba5a74")
+		)
+		(pin "71"
+			(uuid "2f678956-4ee4-5514-bc1a-31a030f34b84")
+		)
+		(pin "72"
+			(uuid "a15d3a45-6da9-5f29-9c83-86ea861d60f2")
+		)
+		(pin "73"
+			(uuid "ada565b3-51f7-5941-aab0-d4a0934f199d")
+		)
+		(pin "74"
+			(uuid "b1c83a3c-8a1b-5d0a-b5db-d9b8cd4628a8")
+		)
+		(pin "75"
+			(uuid "f6aa0f61-18b5-538f-837c-3b8a8ab73dc7")
+		)
+		(pin "76"
+			(uuid "9edcd1bf-71d9-5a9e-9509-31fcf7fa94ff")
+		)
+		(pin "77"
+			(uuid "078e07ca-9aff-54c0-80b0-ba65e2f5a5ba")
+		)
+		(pin "78"
+			(uuid "f4c83ab3-7e05-5306-84bb-a0a87d411b4b")
+		)
+		(pin "79"
+			(uuid "3b5c8f75-c336-5710-ba4b-40dc0f1efa62")
+		)
+		(pin "80"
+			(uuid "74206746-8bc7-5d5d-8d17-c64b655e4a52")
+		)
+		(pin "81"
+			(uuid "2d0d0ebb-6165-511d-ac9f-cd9667e5fd4e")
+		)
+		(pin "82"
+			(uuid "ae05ab56-02d0-5ec4-a1b0-178f2b41eba6")
+		)
+		(pin "83"
+			(uuid "17e6882e-7fef-5180-81f3-503b8a00c791")
+		)
+		(pin "84"
+			(uuid "63263de1-3469-5e62-9ef7-83a0fac9b5a9")
+		)
+		(pin "85"
+			(uuid "b256f85c-8a45-5e2d-b1e1-7b5c02122a99")
+		)
+		(pin "86"
+			(uuid "5e6e6cbc-4d42-578e-b531-04ec11829cf5")
+		)
+		(pin "87"
+			(uuid "dc3467b7-6882-5381-9198-597528dc1666")
+		)
+		(pin "88"
+			(uuid "4753a51f-523e-5f20-96ec-421eff8ba14d")
+		)
+		(pin "89"
+			(uuid "1939ad7a-84eb-545a-94c0-18b8e31b75a3")
+		)
+		(pin "90"
+			(uuid "e9e5c9c2-f2ff-5c38-a613-1d0612713817")
+		)
+		(pin "91"
+			(uuid "e4f8d625-d737-50ac-b6cb-5719c01c324d")
+		)
+		(pin "92"
+			(uuid "84de3e00-037c-510e-9e2a-2e6f9d0723ba")
+		)
+		(pin "93"
+			(uuid "5cce3792-7b13-5ab2-a607-49d57eaf8859")
+		)
+		(pin "94"
+			(uuid "365a64f5-9877-5997-ab89-201f7a1ae2f2")
+		)
+		(pin "95"
+			(uuid "ff1d7056-f5af-5156-bfa8-5fd7e700f0d2")
+		)
+		(pin "96"
+			(uuid "23471b36-e36c-5d7e-bab7-9bd09e9df3cf")
+		)
+		(pin "97"
+			(uuid "3fa2ef58-1444-53f0-8614-8b8bf585f4c7")
+		)
+		(pin "98"
+			(uuid "af7389b8-7bbb-5666-b240-609e49587bfc")
+		)
+		(pin "99"
+			(uuid "a4c9734e-b8c4-5523-9398-746abf59399d")
+		)
+		(pin "100"
+			(uuid "38563954-8844-5431-a7cb-ceef0b4c3920")
+		)
+		(instances
+			(project "rk3576_extended"
+				(path "/edd50f90-b35f-481e-b36f-a8058508223e/19314436-b676-43b8-bb8f-74b1772b22a6"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

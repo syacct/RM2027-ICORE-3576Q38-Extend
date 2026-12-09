@@ -42,3 +42,13 @@ v0.1/**
 !v0.1/*.kicad_wks
 !v0.1/sym-lib-table
 !v0.1/fp-lib-table
+
+
+v0.2/**
+!v0.2/*.kicad_pro
+!v0.2/*.kicad_pcb
+!v0.2/*.kicad_sch
+!v0.2/*.kicad_sym
+!v0.2/*.kicad_wks
+!v0.2/sym-lib-table
+!v0.2/fp-lib-table
